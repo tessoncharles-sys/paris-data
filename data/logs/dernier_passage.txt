@@ -1,28 +1,11 @@
-Passage du 2026-11-30 10:37 UTC
+Passage du 2026-11-30 13:52 UTC
 football-data : 39 fichiers ; API-Football : {'2026-11-30': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", '2026-12-01': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"}
   erreur API /status {} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
 cotes foot : 0 matchs reconnus, 0 requêtes, 0 matchs avec cotes en cache
-  crédits restants : 137, budget du jour : 30 ; autres sports disponibles : basketball_euroleague, basketball_nba, basketball_nba_championship_winner, basketball_nbl, basketball_ncaab, basketball_ncaab_championship_winner, handball_germany_bundesliga
-  erreur 429 /sports/soccer_efl_champ/events {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-  erreur 429 /sports/soccer_portugal_primeira_liga/events {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-  erreur 429 /sports/soccer_italy_serie_b/events {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-  erreur 429 /sports/soccer_spain_segunda_division/events {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-  erreur 429 /sports/soccer_turkey_super_league/events {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-  erreur 429 /sports/soccer_greece_super_league/events {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-  erreur 429 /sports/soccer_england_league1/events {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-  erreur 429 /sports/handball_germany_bundesliga/odds {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-cotes françaises : 88 matchs, 9 crédits utilisés, None restants ce mois-ci
+cotes françaises : déjà relevées aujourd'hui, rien à faire
 9 matchs analysés, 18 paris retenus
-{'matchs_historique': 29546, 'matchs_programmes': 34, 'complet': False}
-tennis : 18 matchs, 540 cotes justes
+{'matchs_historique': 29548, 'matchs_programmes': 48, 'complet': False}
+tennis : 16 matchs, 480 cotes justes
   erreur API /games {'date': '2026-11-29', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
   erreur API /games {'date': '2026-11-30', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
   erreur API /games {'date': '2026-12-01', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
@@ -35,4 +18,4 @@ handball : 0 matchs, 0 cotes justes
   erreur API /status {} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
 basket : 0 matchs suivis, 0 résultats, 0 à venir, cotes pour 0
 basket : 0 matchs, 0 cotes justes
-{'Football': 9, 'Tennis': 18}
+{'Football': 9, 'Tennis': 16}
