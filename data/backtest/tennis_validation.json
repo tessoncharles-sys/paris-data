@@ -1,7 +1,7 @@
 {
- "matchs": 14961,
- "periode": "2025-01-20 → 2026-11-01",
- "verification_depuis": "2026-01-05",
+ "matchs": 14739,
+ "periode": "2025-02-19 → 2026-12-01",
+ "verification_depuis": "2026-02-04",
  "hold_moyen": {
   "ATP|dur": 0.8,
   "ATP|terre": 0.77,
@@ -15,63 +15,63 @@
  "precision_vainqueur_favori_test": 0.641,
  "validation_test": {
   "Handicap jeux": {
-   "predictions": 80100,
-   "brier_brut": 0.2304,
-   "brier_calibre": 0.2249,
+   "predictions": 74980,
+   "brier_brut": 0.23,
+   "brier_calibre": 0.2256,
    "calibration": [
-    "16% annoncé → 16% réel (n=2323)",
-    "25% annoncé → 27% réel (n=7568)",
-    "35% annoncé → 35% réel (n=11619)",
-    "45% annoncé → 45% réel (n=18540)",
-    "55% annoncé → 55% réel (n=18540)",
-    "65% annoncé → 65% réel (n=11619)",
-    "75% annoncé → 73% réel (n=7568)",
-    "84% annoncé → 84% réel (n=2217)",
-    "92% annoncé → 90% réel (n=106)"
+    "16% annoncé → 16% réel (n=2322)",
+    "25% annoncé → 27% réel (n=7143)",
+    "35% annoncé → 36% réel (n=11107)",
+    "45% annoncé → 46% réel (n=16918)",
+    "55% annoncé → 54% réel (n=16918)",
+    "65% annoncé → 64% réel (n=11107)",
+    "75% annoncé → 73% réel (n=7143)",
+    "84% annoncé → 83% réel (n=2202)",
+    "92% annoncé → 88% réel (n=120)"
    ]
   },
   "Sets": {
-   "predictions": 48532,
-   "brier_brut": 0.1988,
-   "brier_calibre": 0.1933,
+   "predictions": 45343,
+   "brier_brut": 0.1989,
+   "brier_calibre": 0.1941,
    "calibration": [
-    "16% annoncé → 16% réel (n=8986)",
-    "24% annoncé → 24% réel (n=9292)",
-    "36% annoncé → 37% réel (n=11449)",
-    "45% annoncé → 46% réel (n=3077)",
-    "55% annoncé → 55% réel (n=3658)",
-    "65% annoncé → 65% réel (n=4190)",
-    "75% annoncé → 75% réel (n=4638)",
-    "84% annoncé → 84% réel (n=2578)",
-    "93% annoncé → 95% réel (n=664)"
+    "16% annoncé → 17% réel (n=8320)",
+    "24% annoncé → 24% réel (n=8748)",
+    "36% annoncé → 37% réel (n=10557)",
+    "45% annoncé → 46% réel (n=3123)",
+    "56% annoncé → 55% réel (n=3414)",
+    "65% annoncé → 65% réel (n=3809)",
+    "75% annoncé → 75% réel (n=4288)",
+    "84% annoncé → 84% réel (n=2453)",
+    "93% annoncé → 95% réel (n=631)"
    ]
   },
   "Total jeux": {
-   "predictions": 80100,
-   "brier_brut": 0.2403,
-   "brier_calibre": 0.2242,
+   "predictions": 74980,
+   "brier_brut": 0.2402,
+   "brier_calibre": 0.2254,
    "calibration": [
-    "28% annoncé → 28% réel (n=9326)",
-    "35% annoncé → 35% réel (n=23759)",
-    "42% annoncé → 42% réel (n=6946)",
-    "58% annoncé → 58% réel (n=6946)",
-    "65% annoncé → 65% réel (n=23759)",
-    "72% annoncé → 72% réel (n=9326)"
+    "28% annoncé → 29% réel (n=8769)",
+    "35% annoncé → 36% réel (n=22289)",
+    "42% annoncé → 43% réel (n=6400)",
+    "58% annoncé → 57% réel (n=6400)",
+    "65% annoncé → 64% réel (n=22289)",
+    "72% annoncé → 71% réel (n=8769)"
    ]
   },
   "Vainqueur": {
-   "predictions": 8010,
-   "brier_brut": 0.2195,
-   "brier_calibre": 0.2195,
+   "predictions": 7498,
+   "brier_brut": 0.2199,
+   "brier_calibre": 0.2199,
    "calibration": [
-    "15% annoncé → 13% réel (n=195)",
-    "26% annoncé → 23% réel (n=617)",
-    "36% annoncé → 34% réel (n=1333)",
-    "45% annoncé → 46% réel (n=1755)",
-    "55% annoncé → 55% réel (n=1670)",
-    "64% annoncé → 66% réel (n=1417)",
-    "74% annoncé → 76% réel (n=738)",
-    "84% annoncé → 86% réel (n=251)"
+    "15% annoncé → 12% réel (n=185)",
+    "25% annoncé → 24% réel (n=607)",
+    "36% annoncé → 34% réel (n=1251)",
+    "45% annoncé → 45% réel (n=1550)",
+    "55% annoncé → 54% réel (n=1526)",
+    "64% annoncé → 64% réel (n=1324)",
+    "74% annoncé → 75% réel (n=748)",
+    "84% annoncé → 84% réel (n=260)"
    ]
   }
  }

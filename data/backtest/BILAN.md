@@ -1,32 +1,32 @@
-# Bilan de fiabilité du modèle — mis à jour le 01/11/2026
+# Bilan de fiabilité du modèle — mis à jour le 01/12/2026
 
 Lecture : « 64 % annoncé → 63 % réel » veut dire que quand le modèle annonce 64 %, l'issue arrive vraiment 63 % du temps.
 Le score de Brier mesure l'erreur : plus il est bas, mieux c'est.
 
-## Football (période testée 2026-01-05 → 2026-11-01, vérification après 2026-07-04)
+## Football (période testée 2026-02-04 → 2026-12-01, vérification après 2026-08-03)
 
-- **+/- 1,5 et 3,5 buts** : Brier modèle 0.1937
-  - 57% annoncé → 62% réel (n=84)
-- **+/- 2,5 buts** : Brier modèle 0.2406, marché 0.2379 (le marché fait mieux)
-  - 54% annoncé → 55% réel (n=1060)
-- **1X2** : Brier modèle 0.201, marché 0.196 (le marché fait mieux)
-  - 54% annoncé → 55% réel (n=345)
-- **Buts par équipe** : Brier modèle 0.2027
-  - 66% annoncé → 69% réel (n=757)
-- **Cartons** : Brier modèle 0.2376
-  - 55% annoncé → 56% réel (n=1470)
-- **Corners** : Brier modèle 0.2361
-  - 55% annoncé → 56% réel (n=2270)
-- **Double chance** : Brier modèle 0.201, marché 0.196 (le marché fait mieux)
-  - 66% annoncé → 66% réel (n=805)
-- **Les 2 marquent** : Brier modèle 0.2431
-  - 55% annoncé → 56% réel (n=1083)
+- **+/- 1,5 et 3,5 buts** : Brier modèle 0.1948
+  - 57% annoncé → 54% réel (n=160)
+- **+/- 2,5 buts** : Brier modèle 0.2419, marché 0.2391 (le marché fait mieux)
+  - 55% annoncé → 54% réel (n=1548)
+- **1X2** : Brier modèle 0.1994, marché 0.1945 (le marché fait mieux)
+  - 54% annoncé → 57% réel (n=523)
+- **Buts par équipe** : Brier modèle 0.2034
+  - 66% annoncé → 66% réel (n=1184)
+- **Cartons** : Brier modèle 0.2358
+  - 55% annoncé → 55% réel (n=2178)
+- **Corners** : Brier modèle 0.2366
+  - 55% annoncé → 56% réel (n=3475)
+- **Double chance** : Brier modèle 0.1994, marché 0.1945 (le marché fait mieux)
+  - 66% annoncé → 65% réel (n=1133)
+- **Les 2 marquent** : Brier modèle 0.2449
+  - 55% annoncé → 54% réel (n=1659)
 - **Paris simulés contre la cote moyenne** : 0 paris, rendement n/a
 
-## Tennis (14961 matchs, 2025-01-20 → 2026-11-01, vérification depuis 2026-01-05)
+## Tennis (14739 matchs, 2025-02-19 → 2026-12-01, vérification depuis 2026-02-04)
 
 - **Favori Elo gagnant** : 64% des matchs
-- **Handicap jeux** : Brier 0.2249 ; 55% annoncé → 55% réel (n=18540)
-- **Sets** : Brier 0.1933 ; 55% annoncé → 55% réel (n=3658)
-- **Total jeux** : Brier 0.2242 ; 58% annoncé → 58% réel (n=6946)
-- **Vainqueur** : Brier 0.2195 ; 55% annoncé → 55% réel (n=1670)
+- **Handicap jeux** : Brier 0.2256 ; 55% annoncé → 54% réel (n=16918)
+- **Sets** : Brier 0.1941 ; 56% annoncé → 55% réel (n=3414)
+- **Total jeux** : Brier 0.2254 ; 58% annoncé → 57% réel (n=6400)
+- **Vainqueur** : Brier 0.2199 ; 55% annoncé → 54% réel (n=1526)
