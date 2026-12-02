@@ -1,6 +1,4 @@
 id,tour,event_id,event,major,round,date,status,venue,p1_id,p1,p2_id,p2,p1_rank,p2_rank,winner,sets
-186866,WTA,801-2026,Open Angers Loire Trélazé,False,Round 1,2026-12-02T09:30Z,STATUS_SCHEDULED,"Angers, France",14080,Veronika Podrez,3954,Mariam Bolkvadze,4.0,,0,
-186870,WTA,801-2026,Open Angers Loire Trélazé,False,Round 1,2026-12-02T11:00Z,STATUS_SCHEDULED,"Angers, France",3001,Katarina Zavatska,14631,Diana Martynov,,,0,
 186859,WTA,801-2026,Open Angers Loire Trélazé,False,Round 2,2026-12-02T13:00Z,STATUS_SCHEDULED,"Angers, France",3286,Jessika Ponchet,16002,Teodora Kostovic,,7.0,0,
 186865,WTA,801-2026,Open Angers Loire Trélazé,False,Round 2,2026-12-02T14:30Z,STATUS_SCHEDULED,"Angers, France",7209,Sonay Kartal,2910,Greet Minnen,1.0,,0,
 186873,WTA,801-2026,Open Angers Loire Trélazé,False,Round 2,2026-12-02T18:00Z,STATUS_SCHEDULED,"Angers, France",12844,Sarah Iliev,707,Zhang Shuai,,2.0,0,
