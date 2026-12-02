@@ -1,21 +1,22 @@
-Passage du 2026-12-02 11:59 UTC
-football-data : 39 fichiers ; API-Football : {'2026-12-02': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", '2026-12-03': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"}
+Passage du 2026-12-02 23:23 UTC
+football-data : 39 fichiers ; API-Football : {'2026-12-03': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", '2026-12-04': "erreur API : {'plan': 'Free plans do not have access to this date, try from 2026-12-01 to 2026-12-03.'}"}
   erreur API /status {} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
 cotes foot : 0 matchs reconnus, 0 requêtes, 0 matchs avec cotes en cache
-cotes françaises : déjà relevées aujourd'hui, rien à faire
-17 matchs analysés, 34 paris retenus
-{'matchs_historique': 29580, 'matchs_programmes': 16, 'complet': False}
-tennis : 10 matchs, 300 cotes justes
-  erreur API /games {'date': '2026-12-01', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
+  crédits restants : 489, budget du jour : 16 ; autres sports disponibles : basketball_euroleague, basketball_nba, basketball_nba_championship_winner, basketball_nbl, basketball_ncaab, basketball_ncaab_championship_winner, basketball_wncaab, handball_germany_bundesliga
+cotes françaises : 54 matchs, 5 crédits utilisés, 484 restants ce mois-ci
+1 matchs analysés, 2 paris retenus
+{'matchs_historique': 29588, 'matchs_programmes': 17, 'complet': False}
+tennis : 7 matchs, 210 cotes justes
   erreur API /games {'date': '2026-12-02', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
   erreur API /games {'date': '2026-12-03', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
+  erreur API /games {'date': '2026-12-04', 'timezone': 'Europe/Paris'} {'plan': 'Free plans do not have access to this date, try from 2026-12-01 to 2026-12-03.'}
   erreur API /status {} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
 handball : 0 matchs suivis, 0 résultats, 0 à venir, cotes pour 0
 handball : 0 matchs, 0 cotes justes
-  erreur API /games {'date': '2026-12-01', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
   erreur API /games {'date': '2026-12-02', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
   erreur API /games {'date': '2026-12-03', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
+  erreur API /games {'date': '2026-12-04', 'timezone': 'Europe/Paris'} {'plan': 'Free plans do not have access to this date, try from 2026-12-01 to 2026-12-03.'}
   erreur API /status {} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
 basket : 0 matchs suivis, 0 résultats, 0 à venir, cotes pour 0
 basket : 0 matchs, 0 cotes justes
-{'Football': 17, 'Tennis': 10}
+{'Football': 1, 'Tennis': 7}
