@@ -1,5 +1,4 @@
 id,tour,event_id,event,major,round,date,status,venue,p1_id,p1,p2_id,p2,p1_rank,p2_rank,winner,sets
-186861,WTA,801-2026,Open Angers Loire Trélazé,False,Round 2,2026-12-03T10:00Z,STATUS_SCHEDULED,"Angers, France",14080,Veronika Podrez,8681,Weronika Falkowska,4.0,,0,
 186874,WTA,801-2026,Open Angers Loire Trélazé,False,Round 2,2026-12-03T12:00Z,STATUS_SCHEDULED,"Angers, France",2848,Oceane Dodin,5352,Mina Hodzic,,,0,
 186863,WTA,801-2026,Open Angers Loire Trélazé,False,Round 2,2026-12-03T18:00Z,STATUS_SCHEDULED,"Angers, France",3001,Katarina Zavatska,3508,Clara Burel,,8.0,0,
 186857,WTA,801-2026,Open Angers Loire Trélazé,False,Round 2,2026-12-03T19:30Z,STATUS_SCHEDULED,"Angers, France",6061,Elsa Jacquemot,14566,Aliona Falei,5.0,,0,
