@@ -1,6 +1,6 @@
 id,tour,event_id,event,major,round,date,status,venue,p1_id,p1,p2_id,p2,p1_rank,p2_rank,winner,sets
 186875,WTA,801-2026,Open Angers Loire Trélazé,False,Semifinal,2026-12-05T14:00Z,STATUS_SCHEDULED,"Angers, France",14566,Aliona Falei,707,Zhang Shuai,,2.0,0,
-186876,WTA,801-2026,Open Angers Loire Trélazé,False,Semifinal,2026-12-05T15:30Z,STATUS_SCHEDULED,"Angers, France",3508,Clara Burel,-4,TBD,8.0,,0,
+186876,WTA,801-2026,Open Angers Loire Trélazé,False,Semifinal,2026-12-05T15:30Z,STATUS_SCHEDULED,"Angers, France",3508,Clara Burel,16002,Teodora Kostovic,8.0,7.0,0,
 186881,WTA,801-2026,Open Angers Loire Trélazé,False,Final,2026-12-06T05:00Z,STATUS_SCHEDULED,"Angers, France",-3,TBD,-4,TBD,,,0,
 186919,WTA,1038-2026,Quito Open,False,Semifinal,2026-12-05T15:30Z,STATUS_SCHEDULED,"Quito, Ecuador",2177,Laura Pigossi,10197,Ipek Oz,,,0,
 186918,WTA,1038-2026,Quito Open,False,Semifinal,2026-12-05T17:00Z,STATUS_SCHEDULED,"Quito, Ecuador",6769,Darja Semenistaja,6209,Anastasia Zolotareva,4.0,,0,
