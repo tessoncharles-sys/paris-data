@@ -1,10 +1,10 @@
-Passage du 2026-12-06 16:37 UTC
+Passage du 2026-12-06 21:29 UTC
 football-data : 39 fichiers ; API-Football : {'2026-12-06': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", '2026-12-07': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"}
   erreur API /status {} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
 cotes foot : 0 matchs reconnus, 0 requêtes, 0 matchs avec cotes en cache
 cotes françaises : déjà relevées aujourd'hui, rien à faire
 56 matchs analysés, 112 paris retenus
-{'matchs_historique': 29609, 'matchs_programmes': 0, 'complet': False}
+{'matchs_historique': 29611, 'matchs_programmes': 0, 'complet': False}
 tennis : 0 matchs, 0 cotes justes
   erreur API /games {'date': '2026-12-05', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
   erreur API /games {'date': '2026-12-06', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
