@@ -1,5 +1,4 @@
 id,tour,event_id,event,major,round,date,status,venue,p1_id,p1,p2_id,p2,p1_rank,p2_rank,winner,sets
-187758,ATP,865-2026,Next Gen ATP Finals,False,Group Stage,2026-12-09T13:00Z,STATUS_SCHEDULED,"Reggio Calabria, Italy",15473,Moise Kouame,15203,Pierluigi Basile,2,8,0,
 187759,ATP,865-2026,Next Gen ATP Finals,False,Group Stage,2026-12-09T14:30Z,STATUS_SCHEDULED,"Reggio Calabria, Italy",13871,Rei Sakamoto,10640,Jan Kumstat,3,6,0,
 187753,ATP,865-2026,Next Gen ATP Finals,False,Group Stage,2026-12-09T18:30Z,STATUS_SCHEDULED,"Reggio Calabria, Italy",14601,Federico Cina,11641,Darwin Blanch,4,5,0,
 187752,ATP,865-2026,Next Gen ATP Finals,False,Group Stage,2026-12-09T20:00Z,STATUS_SCHEDULED,"Reggio Calabria, Italy",11640,Martin Landaluce,11457,Joel Josef Schwaerzler,1,7,0,

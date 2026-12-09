@@ -1,15 +1,10 @@
-Passage du 2026-12-09 00:19 UTC
+Passage du 2026-12-09 13:39 UTC
 football-data : 39 fichiers ; API-Football : {'2026-12-09': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", '2026-12-10': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"}
   erreur API /status {} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
 cotes foot : 0 matchs reconnus, 0 requêtes, 0 matchs avec cotes en cache
-  crédits restants : 413, budget du jour : 17 ; autres sports disponibles : basketball_euroleague, basketball_nba, basketball_nba_championship_winner, basketball_nbl, basketball_ncaab, basketball_ncaab_championship_winner, basketball_wncaab, handball_germany_bundesliga
-  erreur 429 /sports/soccer_greece_super_league/events {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-  erreur 429 /sports/soccer_england_league2/events {"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
-
-cotes françaises : 55 matchs, 6 crédits utilisés, 407 restants ce mois-ci
+cotes françaises : déjà relevées aujourd'hui, rien à faire
 13 matchs analysés, 26 paris retenus
-{'matchs_historique': 29611, 'matchs_programmes': 12, 'complet': False}
+{'matchs_historique': 29611, 'matchs_programmes': 11, 'complet': False}
 tennis : 7 matchs, 210 cotes justes
   erreur API /games {'date': '2026-12-08', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
   erreur API /games {'date': '2026-12-09', 'timezone': 'Europe/Paris'} {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}
