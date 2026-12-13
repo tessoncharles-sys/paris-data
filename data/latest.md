@@ -1,4 +1,4 @@
-# Sélection du 2026-12-13
+# Sélection du 2026-12-14
 
 ## Value confirmée par le marché
 
@@ -6,25 +6,23 @@ _Aucune aujourd'hui._
 
 ## À vérifier sur Winamax (pas de cote marché dans les données)
 
-- Anderlecht - Charleroi — Dom. +0.5 but : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
-- La Coruna - Ath Bilbao — +1.5 buts : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
-- Werder Bremen - Leverkusen — 12 : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
-- Sociedad - Getafe — 12 : proba 77%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 - Espanol - Celta — -3.5 buts : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Cremonese - Carrarese — -3.5 buts : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Valladolid - Tenerife — 1N : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Parma - Fiorentina — 12 : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Kocaelispor - Genclerbirligi — -3.5 buts : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Anderlecht - Charleroi — +1.5 buts : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Fenerbahce - Trabzonspor — 12 : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Napoli - Milan — Dom. +0.5 but : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
 - Atalanta - Genoa — 1N : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Virtus Entella - Arezzo — Dom. +0.5 but : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Virtus Entella - Arezzo — 1N : proba 77%, **jouer seulement si cote ≥ 1.36** — fiabilité bonne
-- Fenerbahce - Trabzonspor — Ext. +0.5 but : proba 77%, **jouer seulement si cote ≥ 1.37** — fiabilité bonne
-- Granada - Girona — +1.5 buts : proba 77%, **jouer seulement si cote ≥ 1.37** — fiabilité bonne
-- Arsenal - Bournemouth — 12 : proba 77%, **jouer seulement si cote ≥ 1.37** — fiabilité bonne
-- Avellino - Empoli — +1.5 buts : proba 77%, **jouer seulement si cote ≥ 1.37** — fiabilité bonne
-- Brighton - Everton — +1.5 buts : proba 77%, **jouer seulement si cote ≥ 1.37** — fiabilité bonne
+- Sochaux - Montpellier — -3.5 buts : proba 76%, **jouer seulement si cote ≥ 1.38** — fiabilité bonne
+- Atalanta - Genoa — 12 : proba 75%, **jouer seulement si cote ≥ 1.39** — fiabilité bonne
+- Sochaux - Montpellier — Ext. +0.5 but : proba 75%, **jouer seulement si cote ≥ 1.4** — fiabilité bonne
+- Hull - Tottenham — 12 : proba 75%, **jouer seulement si cote ≥ 1.41** — fiabilité bonne
+- Hull - Tottenham — -3.5 buts : proba 74%, **jouer seulement si cote ≥ 1.42** — fiabilité bonne
+- Eldense - Andorra — Ext. +0.5 but : proba 74%, **jouer seulement si cote ≥ 1.42** — fiabilité bonne
+- Kifisia - OFI Crete — 12 : proba 72%, **jouer seulement si cote ≥ 1.46** — fiabilité bonne
+- Eldense - Andorra — 12 : proba 71%, **jouer seulement si cote ≥ 1.47** — fiabilité bonne
+- Espanol - Celta — Dom. +0.5 but : proba 71%, **jouer seulement si cote ≥ 1.48** — fiabilité bonne
+- Gaziantep - Besiktas — Dom. +0.5 but : proba 70%, **jouer seulement si cote ≥ 1.5** — fiabilité bonne
+- Kifisia - OFI Crete — 1N : proba 70%, **jouer seulement si cote ≥ 1.5** — fiabilité bonne
+- Juventus - Monza — Ext. +0.5 but : proba 67%, **jouer seulement si cote ≥ 1.57** — fiabilité bonne
+- Juventus - Monza — Dom. +1.5 but : proba 66%, **jouer seulement si cote ≥ 1.58** — fiabilité bonne
+- Benfica - Sp Braga — -3.5 buts : proba 65%, **jouer seulement si cote ≥ 1.61** — fiabilité bonne
+- Gaziantep - Besiktas — -3.5 buts : proba 63%, **jouer seulement si cote ≥ 1.67** — fiabilité bonne
+- Benfica - Sp Braga — Ext. +0.5 but : proba 62%, **jouer seulement si cote ≥ 1.68** — fiabilité bonne
 
-_63 matchs analysés, 0 écartés._
+_9 matchs analysés, 0 écartés._
