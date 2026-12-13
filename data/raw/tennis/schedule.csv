@@ -1,9 +1,6 @@
 id,tour,event_id,event,major,round,date,status,venue,p1_id,p1,p2_id,p2,p1_rank,p2_rank,winner,sets
 187768,ATP,865-2026,Next Gen ATP Finals,False,Final,2026-12-13T16:00Z,STATUS_SCHEDULED,"Reggio Calabria, Italy",11640,Martin Landaluce,11641,Darwin Blanch,1.0,5.0,0,
-187766,WTA,504-2026,Open BLS de Limoges,False,Qualifying Final,2026-12-13T09:30Z,STATUS_SCHEDULED,"Limoges, France",17027,Aneta Kucmova,17217,Min Liu,,,0,
-187765,WTA,504-2026,Open BLS de Limoges,False,Qualifying Final,2026-12-13T11:00Z,STATUS_SCHEDULED,"Limoges, France",5352,Mina Hodzic,18648,Liv Boulard,,,0,
-187764,WTA,504-2026,Open BLS de Limoges,False,Qualifying Final,2026-12-13T12:30Z,STATUS_SCHEDULED,"Limoges, France",5133,Aneta Laboutkova,4792,Ekaterina Kazionova,,,0,
-187767,WTA,504-2026,Open BLS de Limoges,False,Qualifying Final,2026-12-13T14:00Z,STATUS_SCHEDULED,"Limoges, France",14631,Diana Martynov,10166,Tina Nadine Smith,,,0,
+187767,WTA,504-2026,Open BLS de Limoges,False,Qualifying Final,2026-12-13T15:00Z,STATUS_SCHEDULED,"Limoges, France",14631,Diana Martynov,10166,Tina Nadine Smith,,,0,
 187602,WTA,504-2026,Open BLS de Limoges,False,Round 1,2026-12-14T05:00Z,STATUS_SCHEDULED,"Limoges, France",3141,Berfu Cengiz,-4,TBD,,,0,
 187603,WTA,504-2026,Open BLS de Limoges,False,Round 1,2026-12-14T05:00Z,STATUS_SCHEDULED,"Limoges, France",3705,Joanna Garland,6508,Lucie Nguyen Tan,8.0,,0,
 187601,WTA,504-2026,Open BLS de Limoges,False,Round 1,2026-12-14T05:00Z,STATUS_SCHEDULED,"Limoges, France",12171,Jenny Lim,8067,Lucrezia Stefanini,,5.0,0,
