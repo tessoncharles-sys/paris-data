@@ -1,8 +1,7 @@
-Passage du 2026-12-15 04:06 UTC
+Passage du 2026-12-15 06:49 UTC
 football-data : 39 fichiers ; API-Football : {'2026-12-15': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", '2026-12-16': "erreur API : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"}
 cotes foot : pas de matchs à venir
-  crédits restants : 334, budget du jour : 19 ; autres sports disponibles : basketball_euroleague, basketball_nba, basketball_nba_championship_winner, basketball_nbl, basketball_ncaab, basketball_ncaab_championship_winner, handball_germany_bundesliga
-cotes françaises : 49 matchs, 4 crédits utilisés, 330 restants ce mois-ci
+cotes françaises : déjà relevées aujourd'hui, rien à faire
 0 matchs analysés, 0 paris retenus
 {'matchs_historique': 29636, 'matchs_programmes': 18, 'complet': False}
 tennis : 11 matchs, 330 cotes justes
