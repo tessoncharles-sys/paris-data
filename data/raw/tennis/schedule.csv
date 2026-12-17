@@ -1,7 +1,5 @@
 id,tour,event_id,event,major,round,date,status,venue,p1_id,p1,p2_id,p2,p1_rank,p2_rank,winner,sets
-187613,WTA,504-2026,Open BLS de Limoges,False,Round 2,2026-12-17T15:30Z,STATUS_SCHEDULED,"Limoges, France",3182,Ekaterina Alexandrova,13219,Mia Ristic,1.0,,0,
-187615,WTA,504-2026,Open BLS de Limoges,False,Round 2,2026-12-17T17:00Z,STATUS_SCHEDULED,"Limoges, France",5161,Alice Tubello,2929,Sara Sorribes Tormo,,,0,
-187612,WTA,504-2026,Open BLS de Limoges,False,Quarterfinal,2026-12-18T05:00Z,STATUS_SCHEDULED,"Limoges, France",-3,TBD,-4,TBD,,,0,
-187611,WTA,504-2026,Open BLS de Limoges,False,Quarterfinal,2026-12-18T05:00Z,STATUS_SCHEDULED,"Limoges, France",707,Zhang Shuai,12171,Jenny Lim,4.0,,0,
-187605,WTA,504-2026,Open BLS de Limoges,False,Quarterfinal,2026-12-18T05:00Z,STATUS_SCHEDULED,"Limoges, France",3705,Joanna Garland,-4,TBD,8.0,,0,
-187604,WTA,504-2026,Open BLS de Limoges,False,Quarterfinal,2026-12-18T05:00Z,STATUS_SCHEDULED,"Limoges, France",8411,Lisa Pigato,2910,Greet Minnen,6.0,,0,
+187604,WTA,504-2026,Open BLS de Limoges,False,Quarterfinal,2026-12-18T10:30Z,STATUS_SCHEDULED,"Limoges, France",8411,Lisa Pigato,2910,Greet Minnen,6.0,,0,
+187605,WTA,504-2026,Open BLS de Limoges,False,Quarterfinal,2026-12-18T12:00Z,STATUS_SCHEDULED,"Limoges, France",3705,Joanna Garland,3286,Jessika Ponchet,8.0,,0,
+187611,WTA,504-2026,Open BLS de Limoges,False,Quarterfinal,2026-12-18T13:00Z,STATUS_SCHEDULED,"Limoges, France",707,Zhang Shuai,12171,Jenny Lim,4.0,,0,
+187612,WTA,504-2026,Open BLS de Limoges,False,Quarterfinal,2026-12-18T14:30Z,STATUS_SCHEDULED,"Limoges, France",3182,Ekaterina Alexandrova,5161,Alice Tubello,1.0,,0,
