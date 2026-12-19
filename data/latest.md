@@ -16,7 +16,6 @@ _Aucune aujourd'hui._
 - Ascoli - Modena — +1.5 buts : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 - Newport County - Oldham — Dom. +0.5 but : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 - Genclerbirligi - Corum — Ext. +0.5 but : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
-- Aris - AEK — +1.5 buts : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 - Standard - Anderlecht — +1.5 buts : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 - Rochdale - Bristol Rvs — Ext. +0.5 but : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 - Atalanta - Napoli — Dom. +0.5 but : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
@@ -24,7 +23,8 @@ _Aucune aujourd'hui._
 - Charleroi - Genk — +1.5 buts : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 - St. Gilloise - Club Brugge — +1.5 buts : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 - Arouca - Casa Pia — 1N : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
-- Volos NFC - Levadeiakos — -3.5 buts : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 - Hibernian - St Johnstone — 1N : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
+- Union Berlin - Hoffenheim — 12 : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
+- Ascoli - Modena — Ext. +0.5 but : proba 78%, **jouer seulement si cote ≥ 1.35** — fiabilité bonne
 
 _137 matchs analysés, 0 écartés._
