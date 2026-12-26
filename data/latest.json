@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "genere_le": "2026-12-25T19:29:13+00:00",
+ "date": "2026-12-26",
+ "genere_le": "2026-12-26T07:50:45+00:00",
  "config": {
   "demi_vie_jours": 140,
   "poids_tirs_cadres": 0.5,
@@ -44,9 +44,9 @@
      "cote_juste": 1.48,
      "cote_minimum": 1.56,
      "cote_moyenne_marche": 1.37,
-     "cote_winamax": 1.29,
-     "meilleure_cote_fr": 1.32,
-     "meilleur_operateur": "Betclic"
+     "cote_winamax": 1.3,
+     "meilleure_cote_fr": 1.3,
+     "meilleur_operateur": "Winamax"
     },
     {
      "marche": "N",
@@ -57,9 +57,9 @@
      "cote_juste": 5.54,
      "cote_minimum": 5.82,
      "cote_moyenne_marche": 5.11,
-     "cote_winamax": 4.9,
-     "meilleure_cote_fr": 5.1,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 5.3,
+     "meilleure_cote_fr": 5.4,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -70,7 +70,7 @@
      "cote_juste": 6.85,
      "cote_minimum": 7.19,
      "cote_moyenne_marche": 6.32,
-     "cote_winamax": 5.4,
+     "cote_winamax": 5.9,
      "meilleure_cote_fr": 7.5,
      "meilleur_operateur": "PMU"
     },
@@ -390,9 +390,9 @@
      "cote_juste": 2.59,
      "cote_minimum": 2.72,
      "cote_moyenne_marche": 2.39,
-     "cote_winamax": 2.2,
-     "meilleure_cote_fr": 2.3,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 2.45,
+     "meilleure_cote_fr": 2.57,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -403,8 +403,8 @@
      "cote_juste": 3.79,
      "cote_minimum": 3.98,
      "cote_moyenne_marche": 3.49,
-     "cote_winamax": 3.3,
-     "meilleure_cote_fr": 3.4,
+     "cote_winamax": 3.35,
+     "meilleure_cote_fr": 3.38,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -736,8 +736,8 @@
      "cote_juste": 2.07,
      "cote_minimum": 2.17,
      "cote_moyenne_marche": 1.91,
-     "cote_winamax": 1.82,
-     "meilleure_cote_fr": 1.87,
+     "cote_winamax": 1.92,
+     "meilleure_cote_fr": 1.93,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -749,9 +749,9 @@
      "cote_juste": 4.03,
      "cote_minimum": 4.23,
      "cote_moyenne_marche": 3.72,
-     "cote_winamax": 3.5,
-     "meilleure_cote_fr": 3.6,
-     "meilleur_operateur": "NetBet"
+     "cote_winamax": 3.6,
+     "meilleure_cote_fr": 3.68,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -762,7 +762,7 @@
      "cote_juste": 3.72,
      "cote_minimum": 3.9,
      "cote_moyenne_marche": 3.43,
-     "cote_winamax": 2.95,
+     "cote_winamax": 2.9,
      "meilleure_cote_fr": 3.35,
      "meilleur_operateur": "PMU"
     },
@@ -1082,9 +1082,9 @@
      "cote_juste": 2.97,
      "cote_minimum": 3.12,
      "cote_moyenne_marche": 2.74,
-     "cote_winamax": 2.45,
-     "meilleure_cote_fr": 2.65,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 2.55,
+     "meilleure_cote_fr": 2.68,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -1095,8 +1095,8 @@
      "cote_juste": 3.64,
      "cote_minimum": 3.83,
      "cote_moyenne_marche": 3.36,
-     "cote_winamax": 3.2,
-     "meilleure_cote_fr": 3.28,
+     "cote_winamax": 3.3,
+     "meilleure_cote_fr": 3.35,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -1108,9 +1108,9 @@
      "cote_juste": 2.57,
      "cote_minimum": 2.7,
      "cote_moyenne_marche": 2.37,
-     "cote_winamax": 2.2,
-     "meilleure_cote_fr": 2.3,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 2.3,
+     "meilleure_cote_fr": 2.33,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "1N",
@@ -1429,7 +1429,7 @@
      "cote_minimum": 6.42,
      "cote_moyenne_marche": 5.65,
      "cote_winamax": 4.7,
-     "meilleure_cote_fr": 5.6,
+     "meilleure_cote_fr": 5.75,
      "meilleur_operateur": "PMU"
     },
     {
@@ -1441,7 +1441,7 @@
      "cote_juste": 4.61,
      "cote_minimum": 4.84,
      "cote_moyenne_marche": 4.26,
-     "cote_winamax": 4.0,
+     "cote_winamax": 4.1,
      "meilleure_cote_fr": 4.15,
      "meilleur_operateur": "Betclic"
     },
@@ -1454,8 +1454,8 @@
      "cote_juste": 1.61,
      "cote_minimum": 1.69,
      "cote_moyenne_marche": 1.49,
-     "cote_winamax": 1.43,
-     "meilleure_cote_fr": 1.45,
+     "cote_winamax": 1.48,
+     "meilleure_cote_fr": 1.49,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -1748,6 +1748,1390 @@
    "signaux": ""
   },
   {
+   "match": "Anderlecht - St Truiden",
+   "championnat": "Belgique - Pro League",
+   "div": "B1",
+   "coup_envoi": "2026-12-27 13:30",
+   "buts_attendus": {
+    "dom": 1.68,
+    "ext": 1.37
+   },
+   "lambda_boost": {
+    "dom": 1.888,
+    "ext": 1.289,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 5.0,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.4562,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5073,
+     "proba": 0.5073,
+     "cote_juste": 1.97,
+     "cote_minimum": 2.07,
+     "cote_moyenne_marche": 1.82,
+     "cote_winamax": 1.72,
+     "meilleure_cote_fr": 1.77,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2485,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2398,
+     "proba": 0.2398,
+     "cote_juste": 4.17,
+     "cote_minimum": 4.38,
+     "cote_moyenne_marche": 3.85,
+     "cote_winamax": 3.65,
+     "meilleure_cote_fr": 3.7,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.2962,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2529,
+     "proba": 0.2529,
+     "cote_juste": 3.95,
+     "cote_minimum": 4.15,
+     "cote_moyenne_marche": 3.65,
+     "cote_winamax": 3.15,
+     "meilleure_cote_fr": 3.6,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.7039,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7471,
+     "proba": 0.7471,
+     "cote_juste": 1.34,
+     "cote_minimum": 1.41,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7516,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7602,
+     "proba": 0.7602,
+     "cote_juste": 1.32,
+     "cote_minimum": 1.38,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.5438,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4927,
+     "proba": 0.4927,
+     "cote_juste": 2.03,
+     "cote_minimum": 2.13,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.8044,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8044,
+     "cote_juste": 1.24,
+     "cote_minimum": 1.31,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.1957,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1957,
+     "cote_juste": 5.11,
+     "cote_minimum": 5.37,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.594,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6168,
+     "proba": 0.6168,
+     "cote_juste": 1.62,
+     "cote_minimum": 1.7,
+     "cote_moyenne_marche": 1.51
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4061,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3832,
+     "proba": 0.3832,
+     "cote_juste": 2.61,
+     "cote_minimum": 2.74,
+     "cote_moyenne_marche": 2.43
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3585,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3585,
+     "cote_juste": 2.79,
+     "cote_minimum": 2.93,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6415,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6415,
+     "cote_juste": 1.56,
+     "cote_minimum": 1.64,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.6001,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6001,
+     "cote_juste": 1.67,
+     "cote_minimum": 1.75,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.3999,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3999,
+     "cote_juste": 2.5,
+     "cote_minimum": 2.63,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.8322,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8322,
+     "cote_juste": 1.2,
+     "cote_minimum": 1.26,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.5202,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5202,
+     "cote_juste": 1.92,
+     "cote_minimum": 2.02,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.7499,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7499,
+     "cote_juste": 1.33,
+     "cote_minimum": 1.4,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.4032,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4032,
+     "cote_juste": 2.48,
+     "cote_minimum": 2.6,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.254,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.254,
+     "cote_juste": 3.94,
+     "cote_minimum": 4.13,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6201,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6201,
+     "cote_juste": 1.61,
+     "cote_minimum": 1.69,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3799,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3799,
+     "cote_juste": 2.63,
+     "cote_minimum": 2.76,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.5073,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5073,
+     "cote_juste": 1.97,
+     "cote_minimum": 2.07,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.4927,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4927,
+     "cote_juste": 2.03,
+     "cote_minimum": 2.13,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.3874,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3874,
+     "cote_juste": 2.58,
+     "cote_minimum": 2.71,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.6126,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6126,
+     "cote_juste": 1.63,
+     "cote_minimum": 1.71,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.6603,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6603,
+     "cote_juste": 1.51,
+     "cote_minimum": 1.59,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.3397,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3397,
+     "cote_juste": 2.94,
+     "cote_minimum": 3.09,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4897,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4897,
+     "cote_juste": 2.04,
+     "cote_minimum": 2.14,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5103,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5103,
+     "cote_juste": 1.96,
+     "cote_minimum": 2.06,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "VVVDVNVVVV",
+     "bm": 1.8,
+     "be": 0.7,
+     "marque": 9,
+     "encaisse": 4,
+     "o15": 7,
+     "u35": 8,
+     "o25": 5,
+     "btts": 3
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "DDDDDVNNNV",
+     "bm": 2.2,
+     "be": 2.2,
+     "marque": 8,
+     "encaisse": 10,
+     "o15": 10,
+     "u35": 3,
+     "o25": 8,
+     "btts": 8
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Genk - Lommel SK",
+   "championnat": "Belgique - Pro League",
+   "div": "B1",
+   "coup_envoi": "2026-12-27 16:00",
+   "buts_attendus": {
+    "dom": 1.82,
+    "ext": 1.03
+   },
+   "lambda_boost": {
+    "dom": 2.457,
+    "ext": 1.028,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 2.7,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.5713,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6839,
+     "proba": 0.6839,
+     "cote_juste": 1.46,
+     "cote_minimum": 1.54,
+     "cote_moyenne_marche": 1.35,
+     "cote_winamax": 1.32,
+     "meilleure_cote_fr": 1.33,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2418,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.1807,
+     "proba": 0.1807,
+     "cote_juste": 5.53,
+     "cote_minimum": 5.81,
+     "cote_moyenne_marche": 5.11,
+     "cote_winamax": 4.7,
+     "meilleure_cote_fr": 4.9,
+     "meilleur_operateur": "NetBet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.1924,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.1354,
+     "proba": 0.1354,
+     "cote_juste": 7.39,
+     "cote_minimum": 7.76,
+     "cote_moyenne_marche": 6.82,
+     "cote_winamax": 5.3,
+     "meilleure_cote_fr": 6.75,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.8077,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.8646,
+     "proba": 0.8646,
+     "cote_juste": 1.16,
+     "cote_minimum": 1.21,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7583,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.8193,
+     "proba": 0.8193,
+     "cote_juste": 1.22,
+     "cote_minimum": 1.28,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.4288,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3161,
+     "proba": 0.3161,
+     "cote_juste": 3.16,
+     "cote_minimum": 3.32,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.7885,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7885,
+     "cote_juste": 1.27,
+     "cote_minimum": 1.33,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.2115,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2115,
+     "cote_juste": 4.73,
+     "cote_minimum": 4.96,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5677,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6769,
+     "proba": 0.6769,
+     "cote_juste": 1.48,
+     "cote_minimum": 1.55,
+     "cote_moyenne_marche": 1.37
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4323,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3231,
+     "proba": 0.3231,
+     "cote_juste": 3.09,
+     "cote_minimum": 3.25,
+     "cote_moyenne_marche": 2.87
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3331,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3331,
+     "cote_juste": 3.0,
+     "cote_minimum": 3.15,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6669,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6669,
+     "cote_juste": 1.5,
+     "cote_minimum": 1.57,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5653,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5653,
+     "cote_juste": 1.77,
+     "cote_minimum": 1.86,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4347,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4347,
+     "cote_juste": 2.3,
+     "cote_minimum": 2.42,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.8524,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8524,
+     "cote_juste": 1.17,
+     "cote_minimum": 1.23,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.5566,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5566,
+     "cote_juste": 1.8,
+     "cote_minimum": 1.89,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.6602,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6602,
+     "cote_juste": 1.51,
+     "cote_minimum": 1.59,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.3065,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3065,
+     "cote_juste": 3.26,
+     "cote_minimum": 3.43,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.3582,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3582,
+     "cote_juste": 2.79,
+     "cote_minimum": 2.93,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6832,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6832,
+     "cote_juste": 1.46,
+     "cote_minimum": 1.54,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3168,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3168,
+     "cote_juste": 3.16,
+     "cote_minimum": 3.31,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.5811,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5811,
+     "cote_juste": 1.72,
+     "cote_minimum": 1.81,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.4189,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4189,
+     "cote_juste": 2.39,
+     "cote_minimum": 2.51,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.4626,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4626,
+     "cote_juste": 2.16,
+     "cote_minimum": 2.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.5374,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5374,
+     "cote_juste": 1.86,
+     "cote_minimum": 1.95,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.4193,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4193,
+     "cote_juste": 2.38,
+     "cote_minimum": 2.5,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.5807,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5807,
+     "cote_juste": 1.72,
+     "cote_minimum": 1.81,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.2406,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2406,
+     "cote_juste": 4.16,
+     "cote_minimum": 4.36,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.7594,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7594,
+     "cote_juste": 1.32,
+     "cote_minimum": 1.38,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "NDVVDDVNDV",
+     "bm": 1.5,
+     "be": 1.4,
+     "marque": 6,
+     "encaisse": 8,
+     "o15": 8,
+     "u35": 8,
+     "o25": 6,
+     "btts": 4
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "DNVNVNDDNN",
+     "bm": 1.4,
+     "be": 1.7,
+     "marque": 7,
+     "encaisse": 8,
+     "o15": 8,
+     "u35": 5,
+     "o25": 6,
+     "btts": 6
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Gent - Antwerp",
+   "championnat": "Belgique - Pro League",
+   "div": "B1",
+   "coup_envoi": "2026-12-27 18:30",
+   "buts_attendus": {
+    "dom": 1.77,
+    "ext": 1.1
+   },
+   "lambda_boost": {
+    "dom": 1.788,
+    "ext": 1.013,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 5.0,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.5398,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5498,
+     "proba": 0.5498,
+     "cote_juste": 1.82,
+     "cote_minimum": 1.91,
+     "cote_moyenne_marche": 1.68,
+     "cote_winamax": 1.54,
+     "meilleure_cote_fr": 1.57,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2459,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.245,
+     "proba": 0.245,
+     "cote_juste": 4.08,
+     "cote_minimum": 4.29,
+     "cote_moyenne_marche": 3.77,
+     "cote_winamax": 3.7,
+     "meilleure_cote_fr": 3.75,
+     "meilleur_operateur": "NetBet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.2174,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2052,
+     "proba": 0.2052,
+     "cote_juste": 4.87,
+     "cote_minimum": 5.12,
+     "cote_moyenne_marche": 4.5,
+     "cote_winamax": 4.2,
+     "meilleure_cote_fr": 4.65,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.7826,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7948,
+     "proba": 0.7948,
+     "cote_juste": 1.26,
+     "cote_minimum": 1.32,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7542,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.755,
+     "proba": 0.755,
+     "cote_juste": 1.32,
+     "cote_minimum": 1.39,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.4603,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4502,
+     "proba": 0.4502,
+     "cote_juste": 2.22,
+     "cote_minimum": 2.33,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.79,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.79,
+     "cote_juste": 1.27,
+     "cote_minimum": 1.33,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.21,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.21,
+     "cote_juste": 4.76,
+     "cote_minimum": 5.0,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5702,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5321,
+     "proba": 0.5321,
+     "cote_juste": 1.88,
+     "cote_minimum": 1.97,
+     "cote_moyenne_marche": 1.75
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4298,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4679,
+     "proba": 0.4679,
+     "cote_juste": 2.14,
+     "cote_minimum": 2.24,
+     "cote_moyenne_marche": 1.99
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3355,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3355,
+     "cote_juste": 2.98,
+     "cote_minimum": 3.13,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6645,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6645,
+     "cote_juste": 1.5,
+     "cote_minimum": 1.58,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5731,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5731,
+     "cote_juste": 1.74,
+     "cote_minimum": 1.83,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4269,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4269,
+     "cote_juste": 2.34,
+     "cote_minimum": 2.46,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.8449,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8449,
+     "cote_juste": 1.18,
+     "cote_minimum": 1.24,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.5428,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5428,
+     "cote_juste": 1.84,
+     "cote_minimum": 1.93,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.6823,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6823,
+     "cote_juste": 1.47,
+     "cote_minimum": 1.54,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.3285,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3285,
+     "cote_juste": 3.04,
+     "cote_minimum": 3.2,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.3324,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3324,
+     "cote_juste": 3.01,
+     "cote_minimum": 3.16,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6431,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6431,
+     "cote_juste": 1.55,
+     "cote_minimum": 1.63,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3569,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3569,
+     "cote_juste": 2.8,
+     "cote_minimum": 2.94,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.534,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.534,
+     "cote_juste": 1.87,
+     "cote_minimum": 1.97,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.466,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.466,
+     "cote_juste": 2.15,
+     "cote_minimum": 2.25,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.4144,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4144,
+     "cote_juste": 2.41,
+     "cote_minimum": 2.53,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.5856,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5856,
+     "cote_juste": 1.71,
+     "cote_minimum": 1.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.66,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.66,
+     "cote_juste": 1.52,
+     "cote_minimum": 1.59,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.34,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.34,
+     "cote_juste": 2.94,
+     "cote_minimum": 3.09,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4893,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4893,
+     "cote_juste": 2.04,
+     "cote_minimum": 2.15,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5107,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5107,
+     "cote_juste": 1.96,
+     "cote_minimum": 2.06,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "NVVVDVDDND",
+     "bm": 1.5,
+     "be": 1.3,
+     "marque": 8,
+     "encaisse": 7,
+     "o15": 8,
+     "u35": 6,
+     "o25": 5,
+     "btts": 5
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "DDDVDNNDNV",
+     "bm": 1.3,
+     "be": 1.9,
+     "marque": 8,
+     "encaisse": 8,
+     "o15": 8,
+     "u35": 5,
+     "o25": 7,
+     "btts": 6
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Mechelen - Waregem",
+   "championnat": "Belgique - Pro League",
+   "div": "B1",
+   "coup_envoi": "2026-12-27 19:15",
+   "buts_attendus": {
+    "dom": 1.41,
+    "ext": 1.68
+   },
+   "lambda_boost": {
+    "dom": 1.342,
+    "ext": 1.499,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 4.4,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.3274,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3281,
+     "proba": 0.3281,
+     "cote_juste": 3.05,
+     "cote_minimum": 3.2,
+     "cote_moyenne_marche": 2.81,
+     "cote_winamax": 2.6,
+     "meilleure_cote_fr": 2.8,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2475,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2728,
+     "proba": 0.2728,
+     "cote_juste": 3.67,
+     "cote_minimum": 3.85,
+     "cote_moyenne_marche": 3.38,
+     "cote_winamax": 3.25,
+     "meilleure_cote_fr": 3.3,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.4271,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3991,
+     "proba": 0.3991,
+     "cote_juste": 2.51,
+     "cote_minimum": 2.63,
+     "cote_moyenne_marche": 2.31,
+     "cote_winamax": 2.1,
+     "meilleure_cote_fr": 2.18,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.573,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6009,
+     "proba": 0.6009,
+     "cote_juste": 1.66,
+     "cote_minimum": 1.75,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7525,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7272,
+     "proba": 0.7272,
+     "cote_juste": 1.38,
+     "cote_minimum": 1.44,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.6726,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6719,
+     "proba": 0.6719,
+     "cote_juste": 1.49,
+     "cote_minimum": 1.56,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.8077,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8077,
+     "cote_juste": 1.24,
+     "cote_minimum": 1.3,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.1923,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1923,
+     "cote_juste": 5.2,
+     "cote_minimum": 5.46,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5996,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5428,
+     "proba": 0.5428,
+     "cote_juste": 1.84,
+     "cote_minimum": 1.93,
+     "cote_moyenne_marche": 1.71
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4004,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4572,
+     "proba": 0.4572,
+     "cote_juste": 2.19,
+     "cote_minimum": 2.3,
+     "cote_moyenne_marche": 2.03
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3641,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3641,
+     "cote_juste": 2.75,
+     "cote_minimum": 2.88,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6359,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6359,
+     "cote_juste": 1.57,
+     "cote_minimum": 1.65,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.6045,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6045,
+     "cote_juste": 1.65,
+     "cote_minimum": 1.74,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.3955,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3955,
+     "cote_juste": 2.53,
+     "cote_minimum": 2.66,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.7871,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7871,
+     "cote_juste": 1.27,
+     "cote_minimum": 1.33,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.4469,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4469,
+     "cote_juste": 2.24,
+     "cote_minimum": 2.35,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.8098,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8098,
+     "cote_juste": 1.23,
+     "cote_minimum": 1.3,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.4814,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4814,
+     "cote_juste": 2.08,
+     "cote_minimum": 2.18,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.1859,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1859,
+     "cote_juste": 5.38,
+     "cote_minimum": 5.65,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.62,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.62,
+     "cote_juste": 1.61,
+     "cote_minimum": 1.69,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.38,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.38,
+     "cote_juste": 2.63,
+     "cote_minimum": 2.76,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.5071,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5071,
+     "cote_juste": 1.97,
+     "cote_minimum": 2.07,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.4929,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4929,
+     "cote_juste": 2.03,
+     "cote_minimum": 2.13,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.3873,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3873,
+     "cote_juste": 2.58,
+     "cote_minimum": 2.71,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.6127,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6127,
+     "cote_juste": 1.63,
+     "cote_minimum": 1.71,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.6085,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6085,
+     "cote_juste": 1.64,
+     "cote_minimum": 1.73,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.3915,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3915,
+     "cote_juste": 2.55,
+     "cote_minimum": 2.68,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4317,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4317,
+     "cote_juste": 2.32,
+     "cote_minimum": 2.43,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5683,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5683,
+     "cote_juste": 1.76,
+     "cote_minimum": 1.85,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "DNVVVDDDDN",
+     "bm": 1.1,
+     "be": 2.0,
+     "marque": 6,
+     "encaisse": 8,
+     "o15": 7,
+     "u35": 5,
+     "o25": 5,
+     "btts": 5
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "DDDDDDNVVN",
+     "bm": 1.3,
+     "be": 2.4,
+     "marque": 6,
+     "encaisse": 9,
+     "o15": 8,
+     "u35": 5,
+     "o25": 7,
+     "btts": 5
+    }
+   },
+   "signaux": ""
+  },
+  {
    "match": "Aston Villa - Leeds",
    "championnat": "Angleterre - Premier League",
    "div": "E0",
@@ -1774,9 +3158,9 @@
      "cote_juste": 2.3,
      "cote_minimum": 2.42,
      "cote_moyenne_marche": 2.16,
-     "cote_winamax": 2.1,
-     "meilleure_cote_fr": 2.1,
-     "meilleur_operateur": "Winamax"
+     "cote_winamax": 2.0,
+     "meilleure_cote_fr": 2.08,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -1787,9 +3171,9 @@
      "cote_juste": 3.68,
      "cote_minimum": 3.86,
      "cote_moyenne_marche": 3.45,
-     "cote_winamax": 3.5,
+     "cote_winamax": 3.4,
      "meilleure_cote_fr": 3.5,
-     "meilleur_operateur": "Winamax"
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -1800,8 +3184,8 @@
      "cote_juste": 3.41,
      "cote_minimum": 3.58,
      "cote_moyenne_marche": 3.2,
-     "cote_winamax": 3.0,
-     "meilleure_cote_fr": 3.23,
+     "cote_winamax": 3.25,
+     "meilleure_cote_fr": 3.38,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -1864,7 +3248,7 @@
      "cote_minimum": 2.05,
      "cote_moyenne_marche": 1.82,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.73,
+     "meilleure_cote_fr": 1.72,
      "meilleur_operateur": "PMU"
     },
     {
@@ -1877,7 +3261,7 @@
      "cote_minimum": 2.15,
      "cote_moyenne_marche": 1.91,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.83,
+     "meilleure_cote_fr": 1.85,
      "meilleur_operateur": "PMU"
     },
     {
@@ -2126,9 +3510,9 @@
      "cote_juste": 1.97,
      "cote_minimum": 2.07,
      "cote_moyenne_marche": 1.85,
-     "cote_winamax": 1.84,
-     "meilleure_cote_fr": 1.84,
-     "meilleur_operateur": "Winamax"
+     "cote_winamax": 1.9,
+     "meilleure_cote_fr": 1.91,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -2139,8 +3523,8 @@
      "cote_juste": 3.65,
      "cote_minimum": 3.83,
      "cote_moyenne_marche": 3.43,
-     "cote_winamax": 3.4,
-     "meilleure_cote_fr": 3.48,
+     "cote_winamax": 3.25,
+     "meilleure_cote_fr": 3.37,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -2152,9 +3536,9 @@
      "cote_juste": 4.58,
      "cote_minimum": 4.81,
      "cote_moyenne_marche": 4.3,
-     "cote_winamax": 4.1,
-     "meilleure_cote_fr": 4.35,
-     "meilleur_operateur": "Betclic"
+     "cote_winamax": 4.0,
+     "meilleure_cote_fr": 4.25,
+     "meilleur_operateur": "PMU"
     },
     {
      "marche": "1N",
@@ -2216,8 +3600,8 @@
      "cote_minimum": 2.34,
      "cote_moyenne_marche": 2.08,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.97,
-     "meilleur_operateur": "PMU"
+     "meilleure_cote_fr": 1.99,
+     "meilleur_operateur": "NetBet"
     },
     {
      "marche": "-2.5 buts",
@@ -2229,7 +3613,7 @@
      "cote_minimum": 1.9,
      "cote_moyenne_marche": 1.69,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.61,
+     "meilleure_cote_fr": 1.62,
      "meilleur_operateur": "PMU"
     },
     {
@@ -2478,8 +3862,8 @@
      "cote_juste": 4.14,
      "cote_minimum": 4.34,
      "cote_moyenne_marche": 3.88,
-     "cote_winamax": 3.7,
-     "meilleure_cote_fr": 3.95,
+     "cote_winamax": 4.0,
+     "meilleure_cote_fr": 4.35,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -2492,7 +3876,7 @@
      "cote_minimum": 4.05,
      "cote_moyenne_marche": 3.62,
      "cote_winamax": 3.65,
-     "meilleure_cote_fr": 3.65,
+     "meilleure_cote_fr": 3.73,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -2504,9 +3888,9 @@
      "cote_juste": 2.0,
      "cote_minimum": 2.1,
      "cote_moyenne_marche": 1.88,
-     "cote_winamax": 1.82,
-     "meilleure_cote_fr": 1.82,
-     "meilleur_operateur": "Winamax"
+     "cote_winamax": 1.76,
+     "meilleure_cote_fr": 1.79,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "1N",
@@ -2568,7 +3952,7 @@
      "cote_minimum": 1.98,
      "cote_moyenne_marche": 1.76,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.67,
+     "meilleure_cote_fr": 1.65,
      "meilleur_operateur": "PMU"
     },
     {
@@ -2581,7 +3965,7 @@
      "cote_minimum": 2.24,
      "cote_moyenne_marche": 1.99,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.91,
+     "meilleure_cote_fr": 1.93,
      "meilleur_operateur": "PMU"
     },
     {
@@ -2830,8 +4214,8 @@
      "cote_juste": 4.76,
      "cote_minimum": 4.99,
      "cote_moyenne_marche": 4.47,
-     "cote_winamax": 4.1,
-     "meilleure_cote_fr": 4.65,
+     "cote_winamax": 4.0,
+     "meilleure_cote_fr": 4.55,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -2843,8 +4227,8 @@
      "cote_juste": 4.34,
      "cote_minimum": 4.56,
      "cote_moyenne_marche": 4.08,
-     "cote_winamax": 4.2,
-     "meilleure_cote_fr": 4.25,
+     "cote_winamax": 4.1,
+     "meilleure_cote_fr": 4.2,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -2856,9 +4240,9 @@
      "cote_juste": 1.79,
      "cote_minimum": 1.88,
      "cote_moyenne_marche": 1.68,
-     "cote_winamax": 1.62,
-     "meilleure_cote_fr": 1.62,
-     "meilleur_operateur": "Winamax"
+     "cote_winamax": 1.64,
+     "meilleure_cote_fr": 1.66,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "1N",
@@ -2920,7 +4304,7 @@
      "cote_minimum": 1.78,
      "cote_moyenne_marche": 1.58,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.51,
+     "meilleure_cote_fr": 1.5,
      "meilleur_operateur": "PMU"
     },
     {
@@ -2933,7 +4317,7 @@
      "cote_minimum": 2.56,
      "cote_moyenne_marche": 2.27,
      "cote_winamax": null,
-     "meilleure_cote_fr": 2.15,
+     "meilleure_cote_fr": 2.2,
      "meilleur_operateur": "NetBet"
     },
     {
@@ -3183,7 +4567,7 @@
      "cote_minimum": 2.49,
      "cote_moyenne_marche": 2.22,
      "cote_winamax": 2.1,
-     "meilleure_cote_fr": 2.17,
+     "meilleure_cote_fr": 2.22,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -3195,9 +4579,9 @@
      "cote_juste": 3.74,
      "cote_minimum": 3.92,
      "cote_moyenne_marche": 3.5,
-     "cote_winamax": 3.55,
-     "meilleure_cote_fr": 3.55,
-     "meilleur_operateur": "Winamax"
+     "cote_winamax": 3.5,
+     "meilleure_cote_fr": 3.53,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -3208,8 +4592,8 @@
      "cote_juste": 3.22,
      "cote_minimum": 3.38,
      "cote_moyenne_marche": 3.02,
-     "cote_winamax": 2.85,
-     "meilleure_cote_fr": 2.98,
+     "cote_winamax": 2.9,
+     "meilleure_cote_fr": 3.08,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -3272,7 +4656,7 @@
      "cote_minimum": 1.92,
      "cote_moyenne_marche": 1.71,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.68,
+     "meilleure_cote_fr": 1.65,
      "meilleur_operateur": "PMU"
     },
     {
@@ -3285,8 +4669,8 @@
      "cote_minimum": 2.31,
      "cote_moyenne_marche": 2.06,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.91,
-     "meilleur_operateur": "NetBet"
+     "meilleure_cote_fr": 1.93,
+     "meilleur_operateur": "PMU"
     },
     {
      "marche": "+3.5 buts",
@@ -3534,9 +4918,9 @@
      "cote_juste": 5.81,
      "cote_minimum": 6.1,
      "cote_moyenne_marche": 5.44,
-     "cote_winamax": 5.2,
-     "meilleure_cote_fr": 5.4,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 5.0,
+     "meilleure_cote_fr": 5.6,
+     "meilleur_operateur": "PMU"
     },
     {
      "marche": "N",
@@ -3547,8 +4931,8 @@
      "cote_juste": 4.72,
      "cote_minimum": 4.96,
      "cote_moyenne_marche": 4.42,
-     "cote_winamax": 4.4,
-     "meilleure_cote_fr": 4.5,
+     "cote_winamax": 4.7,
+     "meilleure_cote_fr": 4.8,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -3560,8 +4944,8 @@
      "cote_juste": 1.62,
      "cote_minimum": 1.7,
      "cote_moyenne_marche": 1.52,
-     "cote_winamax": 1.48,
-     "meilleure_cote_fr": 1.49,
+     "cote_winamax": 1.45,
+     "meilleure_cote_fr": 1.52,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -3622,10 +5006,7 @@
      "proba": 0.6036,
      "cote_juste": 1.66,
      "cote_minimum": 1.74,
-     "cote_moyenne_marche": 1.55,
-     "cote_winamax": null,
-     "meilleure_cote_fr": 1.51,
-     "meilleur_operateur": "PMU"
+     "cote_moyenne_marche": 1.55
     },
     {
      "marche": "-2.5 buts",
@@ -3635,10 +5016,7 @@
      "proba": 0.3964,
      "cote_juste": 2.52,
      "cote_minimum": 2.65,
-     "cote_moyenne_marche": 2.36,
-     "cote_winamax": null,
-     "meilleure_cote_fr": 2.15,
-     "meilleur_operateur": "PMU"
+     "cote_moyenne_marche": 2.36
     },
     {
      "marche": "+3.5 buts",
@@ -3886,8 +5264,8 @@
      "cote_juste": 3.97,
      "cote_minimum": 4.16,
      "cote_moyenne_marche": 3.72,
-     "cote_winamax": 3.4,
-     "meilleure_cote_fr": 3.7,
+     "cote_winamax": 3.25,
+     "meilleure_cote_fr": 3.6,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -3899,8 +5277,8 @@
      "cote_juste": 4.2,
      "cote_minimum": 4.41,
      "cote_moyenne_marche": 3.94,
-     "cote_winamax": 3.95,
-     "meilleure_cote_fr": 3.95,
+     "cote_winamax": 3.85,
+     "meilleure_cote_fr": 3.85,
      "meilleur_operateur": "Winamax"
     },
     {
@@ -3912,8 +5290,8 @@
      "cote_juste": 1.96,
      "cote_minimum": 2.06,
      "cote_moyenne_marche": 1.84,
-     "cote_winamax": 1.78,
-     "meilleure_cote_fr": 1.82,
+     "cote_winamax": 1.84,
+     "meilleure_cote_fr": 1.87,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -4206,6 +5584,1056 @@
    "signaux": ""
   },
   {
+   "match": "Coventry - Chelsea",
+   "championnat": "Angleterre - Premier League",
+   "div": "E0",
+   "coup_envoi": "2026-12-27 15:00",
+   "buts_attendus": {
+    "dom": 1.46,
+    "ext": 2.13
+   },
+   "lambda_boost": {
+    "dom": 1.156,
+    "ext": 2.054,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 3.7,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.2651,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2034,
+     "proba": 0.2034,
+     "cote_juste": 4.92,
+     "cote_minimum": 5.16,
+     "cote_moyenne_marche": 4.62,
+     "cote_winamax": 4.3,
+     "meilleure_cote_fr": 4.6,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2265,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2201,
+     "proba": 0.2201,
+     "cote_juste": 4.54,
+     "cote_minimum": 4.77,
+     "cote_moyenne_marche": 4.27,
+     "cote_winamax": 4.3,
+     "meilleure_cote_fr": 4.3,
+     "meilleur_operateur": "Winamax"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.5206,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5765,
+     "proba": 0.5765,
+     "cote_juste": 1.73,
+     "cote_minimum": 1.82,
+     "cote_moyenne_marche": 1.63,
+     "cote_winamax": 1.58,
+     "meilleure_cote_fr": 1.6,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.4794,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4235,
+     "proba": 0.4235,
+     "cote_juste": 2.36,
+     "cote_minimum": 2.48,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7737,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7799,
+     "proba": 0.7799,
+     "cote_juste": 1.28,
+     "cote_minimum": 1.35,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.7349,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7966,
+     "proba": 0.7966,
+     "cote_juste": 1.26,
+     "cote_minimum": 1.32,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.8423,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8423,
+     "cote_juste": 1.19,
+     "cote_minimum": 1.25,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.1578,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1578,
+     "cote_juste": 6.34,
+     "cote_minimum": 6.65,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.6593,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6231,
+     "proba": 0.6231,
+     "cote_juste": 1.6,
+     "cote_minimum": 1.69,
+     "cote_moyenne_marche": 1.5
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.3408,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3769,
+     "proba": 0.3769,
+     "cote_juste": 2.65,
+     "cote_minimum": 2.79,
+     "cote_moyenne_marche": 2.48
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.4256,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4256,
+     "cote_juste": 2.35,
+     "cote_minimum": 2.47,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.5744,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5744,
+     "cote_juste": 1.74,
+     "cote_minimum": 1.83,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.6371,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6371,
+     "cote_juste": 1.57,
+     "cote_minimum": 1.65,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.3629,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3629,
+     "cote_juste": 2.76,
+     "cote_minimum": 2.89,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.797,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.797,
+     "cote_juste": 1.25,
+     "cote_minimum": 1.32,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.4622,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4622,
+     "cote_juste": 2.16,
+     "cote_minimum": 2.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.8714,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8714,
+     "cote_juste": 1.15,
+     "cote_minimum": 1.2,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.5796,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5796,
+     "cote_juste": 1.73,
+     "cote_minimum": 1.81,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.1184,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1184,
+     "cote_juste": 8.44,
+     "cote_minimum": 8.87,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6406,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6406,
+     "cote_juste": 1.56,
+     "cote_minimum": 1.64,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3594,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3594,
+     "cote_juste": 2.78,
+     "cote_minimum": 2.92,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.531,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.531,
+     "cote_juste": 1.88,
+     "cote_minimum": 1.98,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.469,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.469,
+     "cote_juste": 2.13,
+     "cote_minimum": 2.24,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.4114,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4114,
+     "cote_juste": 2.43,
+     "cote_minimum": 2.55,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.5886,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5886,
+     "cote_juste": 1.7,
+     "cote_minimum": 1.78,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.5378,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5378,
+     "cote_juste": 1.86,
+     "cote_minimum": 1.95,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.4622,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4622,
+     "cote_juste": 2.16,
+     "cote_minimum": 2.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.3564,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3564,
+     "cote_juste": 2.81,
+     "cote_minimum": 2.95,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.6436,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6436,
+     "cote_juste": 1.55,
+     "cote_minimum": 1.63,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "DDVDVDVDDN",
+     "bm": 1.2,
+     "be": 2.3,
+     "marque": 7,
+     "encaisse": 9,
+     "o15": 9,
+     "u35": 4,
+     "o25": 7,
+     "btts": 6
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "VDVDDDVVND",
+     "bm": 1.5,
+     "be": 1.6,
+     "marque": 7,
+     "encaisse": 7,
+     "o15": 9,
+     "u35": 7,
+     "o25": 5,
+     "btts": 4
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Man United - Nott'm Forest",
+   "championnat": "Angleterre - Premier League",
+   "div": "E0",
+   "coup_envoi": "2026-12-27 17:30",
+   "buts_attendus": {
+    "dom": 1.66,
+    "ext": 1.38
+   },
+   "lambda_boost": {
+    "dom": 1.723,
+    "ext": 1.287,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 3.6,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.4494,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4683,
+     "proba": 0.4683,
+     "cote_juste": 2.14,
+     "cote_minimum": 2.24,
+     "cote_moyenne_marche": 2.0,
+     "cote_winamax": 1.96,
+     "meilleure_cote_fr": 1.98,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2492,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2545,
+     "proba": 0.2545,
+     "cote_juste": 3.93,
+     "cote_minimum": 4.13,
+     "cote_moyenne_marche": 3.68,
+     "cote_winamax": 3.7,
+     "meilleure_cote_fr": 3.7,
+     "meilleur_operateur": "Winamax"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.3019,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2771,
+     "proba": 0.2771,
+     "cote_juste": 3.61,
+     "cote_minimum": 3.79,
+     "cote_moyenne_marche": 3.38,
+     "cote_winamax": 3.05,
+     "meilleure_cote_fr": 3.28,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.6981,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7229,
+     "proba": 0.7229,
+     "cote_juste": 1.38,
+     "cote_minimum": 1.45,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7508,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7455,
+     "proba": 0.7455,
+     "cote_juste": 1.34,
+     "cote_minimum": 1.41,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.5506,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5317,
+     "proba": 0.5317,
+     "cote_juste": 1.88,
+     "cote_minimum": 1.97,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.8035,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8035,
+     "cote_juste": 1.24,
+     "cote_minimum": 1.31,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.1965,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1965,
+     "cote_juste": 5.09,
+     "cote_minimum": 5.34,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5925,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5807,
+     "proba": 0.5807,
+     "cote_juste": 1.72,
+     "cote_minimum": 1.81,
+     "cote_moyenne_marche": 1.61,
+     "cote_winamax": null,
+     "meilleure_cote_fr": 1.54,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4075,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4193,
+     "proba": 0.4193,
+     "cote_juste": 2.39,
+     "cote_minimum": 2.5,
+     "cote_moyenne_marche": 2.23,
+     "cote_winamax": null,
+     "meilleure_cote_fr": 2.12,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3571,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3571,
+     "cote_juste": 2.8,
+     "cote_minimum": 2.94,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6429,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6429,
+     "cote_juste": 1.56,
+     "cote_minimum": 1.63,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5995,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5995,
+     "cote_juste": 1.67,
+     "cote_minimum": 1.75,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4005,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4005,
+     "cote_juste": 2.5,
+     "cote_minimum": 2.62,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.8292,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8292,
+     "cote_juste": 1.21,
+     "cote_minimum": 1.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.5151,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5151,
+     "cote_juste": 1.94,
+     "cote_minimum": 2.04,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.7518,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7518,
+     "cote_juste": 1.33,
+     "cote_minimum": 1.4,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.4056,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4056,
+     "cote_juste": 2.47,
+     "cote_minimum": 2.59,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.2517,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2517,
+     "cote_juste": 3.97,
+     "cote_minimum": 4.17,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6111,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6111,
+     "cote_juste": 1.64,
+     "cote_minimum": 1.72,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3889,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3889,
+     "cote_juste": 2.57,
+     "cote_minimum": 2.7,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.4968,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4968,
+     "cote_juste": 2.01,
+     "cote_minimum": 2.11,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.5032,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5032,
+     "cote_juste": 1.99,
+     "cote_minimum": 2.09,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.3769,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3769,
+     "cote_juste": 2.65,
+     "cote_minimum": 2.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.6231,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6231,
+     "cote_juste": 1.6,
+     "cote_minimum": 1.69,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.5314,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5314,
+     "cote_juste": 1.88,
+     "cote_minimum": 1.98,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.4686,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4686,
+     "cote_juste": 2.13,
+     "cote_minimum": 2.24,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.3497,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3497,
+     "cote_juste": 2.86,
+     "cote_minimum": 3.0,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.6503,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6503,
+     "cote_juste": 1.54,
+     "cote_minimum": 1.61,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "NDDNDDDVDD",
+     "bm": 1.2,
+     "be": 2.6,
+     "marque": 6,
+     "encaisse": 10,
+     "o15": 10,
+     "u35": 5,
+     "o25": 8,
+     "btts": 6
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "DNDVDVNNNV",
+     "bm": 1.2,
+     "be": 1.3,
+     "marque": 6,
+     "encaisse": 9,
+     "o15": 8,
+     "u35": 7,
+     "o25": 4,
+     "btts": 6
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Crystal Palace - Arsenal",
+   "championnat": "Angleterre - Premier League",
+   "div": "E0",
+   "coup_envoi": "2026-12-27 20:00",
+   "buts_attendus": {
+    "dom": 0.91,
+    "ext": 2.14
+   },
+   "lambda_boost": {
+    "dom": 0.913,
+    "ext": 2.198,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 3.7,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.1481,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.1399,
+     "proba": 0.1399,
+     "cote_juste": 7.15,
+     "cote_minimum": 7.51,
+     "cote_moyenne_marche": 6.69,
+     "cote_winamax": 6.0,
+     "meilleure_cote_fr": 7.5,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.217,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.1966,
+     "proba": 0.1966,
+     "cote_juste": 5.09,
+     "cote_minimum": 5.34,
+     "cote_moyenne_marche": 4.76,
+     "cote_winamax": 5.0,
+     "meilleure_cote_fr": 5.0,
+     "meilleur_operateur": "Winamax"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.6544,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6636,
+     "proba": 0.6636,
+     "cote_juste": 1.51,
+     "cote_minimum": 1.58,
+     "cote_moyenne_marche": 1.41,
+     "cote_winamax": 1.38,
+     "meilleure_cote_fr": 1.38,
+     "meilleur_operateur": "Winamax"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.3455,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3364,
+     "proba": 0.3364,
+     "cote_juste": 2.97,
+     "cote_minimum": 3.12,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7832,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.8034,
+     "proba": 0.8034,
+     "cote_juste": 1.24,
+     "cote_minimum": 1.31,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.8519,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.8601,
+     "proba": 0.8601,
+     "cote_juste": 1.16,
+     "cote_minimum": 1.22,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.8039,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8039,
+     "cote_juste": 1.24,
+     "cote_minimum": 1.31,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.1962,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1962,
+     "cote_juste": 5.1,
+     "cote_minimum": 5.35,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5931,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6015,
+     "proba": 0.6015,
+     "cote_juste": 1.66,
+     "cote_minimum": 1.75,
+     "cote_moyenne_marche": 1.55,
+     "cote_winamax": null,
+     "meilleure_cote_fr": 1.43,
+     "meilleur_operateur": "NetBet"
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4069,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3985,
+     "proba": 0.3985,
+     "cote_juste": 2.51,
+     "cote_minimum": 2.64,
+     "cote_moyenne_marche": 2.34,
+     "cote_winamax": null,
+     "meilleure_cote_fr": 2.2,
+     "meilleur_operateur": "NetBet"
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3577,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3577,
+     "cote_juste": 2.8,
+     "cote_minimum": 2.94,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6423,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6423,
+     "cote_juste": 1.56,
+     "cote_minimum": 1.63,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5589,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5589,
+     "cote_juste": 1.79,
+     "cote_minimum": 1.88,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4411,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4411,
+     "cote_juste": 2.27,
+     "cote_minimum": 2.38,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.6609,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6609,
+     "cote_juste": 1.51,
+     "cote_minimum": 1.59,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.2855,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2855,
+     "cote_juste": 3.5,
+     "cote_minimum": 3.68,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.8718,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8718,
+     "cote_juste": 1.15,
+     "cote_minimum": 1.2,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.5802,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5802,
+     "cote_juste": 1.72,
+     "cote_minimum": 1.81,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.1181,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1181,
+     "cote_juste": 8.47,
+     "cote_minimum": 8.89,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6137,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6137,
+     "cote_juste": 1.63,
+     "cote_minimum": 1.71,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3863,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3863,
+     "cote_juste": 2.59,
+     "cote_minimum": 2.72,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.4999,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4999,
+     "cote_juste": 2.0,
+     "cote_minimum": 2.1,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.5001,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5001,
+     "cote_juste": 2.0,
+     "cote_minimum": 2.1,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.38,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.38,
+     "cote_juste": 2.63,
+     "cote_minimum": 2.76,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.62,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.62,
+     "cote_juste": 1.61,
+     "cote_minimum": 1.69,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.5405,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5405,
+     "cote_juste": 1.85,
+     "cote_minimum": 1.94,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.4595,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4595,
+     "cote_juste": 2.18,
+     "cote_minimum": 2.29,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.3591,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3591,
+     "cote_juste": 2.78,
+     "cote_minimum": 2.92,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.6409,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6409,
+     "cote_juste": 1.56,
+     "cote_minimum": 1.64,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "DDDDDDDNVN",
+     "bm": 1.3,
+     "be": 2.6,
+     "marque": 7,
+     "encaisse": 10,
+     "o15": 10,
+     "u35": 4,
+     "o25": 8,
+     "btts": 7
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "VVVVNNNNVV",
+     "bm": 1.8,
+     "be": 0.9,
+     "marque": 10,
+     "encaisse": 6,
+     "o15": 7,
+     "u35": 6,
+     "o25": 4,
+     "btts": 6
+    }
+   },
+   "signaux": ""
+  },
+  {
    "match": "Bolton - Burnley",
    "championnat": "Angleterre - Championship",
    "div": "E1",
@@ -4233,8 +6661,8 @@
      "cote_minimum": 2.52,
      "cote_moyenne_marche": 2.24,
      "cote_winamax": 1.98,
-     "meilleure_cote_fr": 2.2,
-     "meilleur_operateur": "PMU"
+     "meilleure_cote_fr": 2.22,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -4245,9 +6673,9 @@
      "cote_juste": 3.86,
      "cote_minimum": 4.05,
      "cote_moyenne_marche": 3.6,
-     "cote_winamax": 3.5,
-     "meilleure_cote_fr": 3.5,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 3.65,
+     "meilleure_cote_fr": 3.65,
+     "meilleur_operateur": "Winamax"
     },
     {
      "marche": "2",
@@ -4258,9 +6686,9 @@
      "cote_juste": 3.09,
      "cote_minimum": 3.24,
      "cote_moyenne_marche": 2.88,
-     "cote_winamax": 2.65,
-     "meilleure_cote_fr": 2.8,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 2.6,
+     "meilleure_cote_fr": 2.72,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "1N",
@@ -4578,9 +7006,9 @@
      "cote_juste": 3.38,
      "cote_minimum": 3.55,
      "cote_moyenne_marche": 3.16,
-     "cote_winamax": 2.85,
-     "meilleure_cote_fr": 3.1,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 2.95,
+     "meilleure_cote_fr": 3.18,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -4591,9 +7019,9 @@
      "cote_juste": 3.7,
      "cote_minimum": 3.88,
      "cote_moyenne_marche": 3.46,
-     "cote_winamax": 3.2,
-     "meilleure_cote_fr": 3.3,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 3.25,
+     "meilleure_cote_fr": 3.35,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -4605,7 +7033,7 @@
      "cote_minimum": 2.42,
      "cote_moyenne_marche": 2.16,
      "cote_winamax": 2.0,
-     "meilleure_cote_fr": 2.07,
+     "meilleure_cote_fr": 2.05,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -4924,9 +7352,9 @@
      "cote_juste": 3.63,
      "cote_minimum": 3.81,
      "cote_moyenne_marche": 3.4,
-     "cote_winamax": 3.05,
-     "meilleure_cote_fr": 3.3,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 3.0,
+     "meilleure_cote_fr": 3.27,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -4938,8 +7366,8 @@
      "cote_minimum": 3.95,
      "cote_moyenne_marche": 3.52,
      "cote_winamax": 3.25,
-     "meilleure_cote_fr": 3.3,
-     "meilleur_operateur": "Unibet"
+     "meilleure_cote_fr": 3.38,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -4950,7 +7378,7 @@
      "cote_juste": 2.18,
      "cote_minimum": 2.29,
      "cote_moyenne_marche": 2.04,
-     "cote_winamax": 1.92,
+     "cote_winamax": 1.98,
      "meilleure_cote_fr": 2.02,
      "meilleur_operateur": "PMU"
     },
@@ -5270,8 +7698,8 @@
      "cote_juste": 2.21,
      "cote_minimum": 2.32,
      "cote_moyenne_marche": 2.07,
-     "cote_winamax": 1.88,
-     "meilleure_cote_fr": 1.97,
+     "cote_winamax": 1.86,
+     "meilleure_cote_fr": 1.95,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -5283,9 +7711,9 @@
      "cote_juste": 4.09,
      "cote_minimum": 4.29,
      "cote_moyenne_marche": 3.82,
-     "cote_winamax": 3.55,
-     "meilleure_cote_fr": 3.65,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 3.65,
+     "meilleure_cote_fr": 3.8,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -5296,9 +7724,9 @@
      "cote_juste": 3.29,
      "cote_minimum": 3.46,
      "cote_moyenne_marche": 3.08,
-     "cote_winamax": 2.65,
-     "meilleure_cote_fr": 3.0,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 2.75,
+     "meilleure_cote_fr": 3.1,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "1N",
@@ -5616,9 +8044,9 @@
      "cote_juste": 3.92,
      "cote_minimum": 4.12,
      "cote_moyenne_marche": 3.66,
-     "cote_winamax": 3.2,
-     "meilleure_cote_fr": 3.7,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 3.25,
+     "meilleure_cote_fr": 3.63,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -5629,9 +8057,9 @@
      "cote_juste": 3.98,
      "cote_minimum": 4.18,
      "cote_moyenne_marche": 3.72,
-     "cote_winamax": 3.4,
-     "meilleure_cote_fr": 3.5,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 3.55,
+     "meilleure_cote_fr": 3.65,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -5642,8 +8070,8 @@
      "cote_juste": 2.02,
      "cote_minimum": 2.13,
      "cote_moyenne_marche": 1.89,
-     "cote_winamax": 1.8,
-     "meilleure_cote_fr": 1.83,
+     "cote_winamax": 1.76,
+     "meilleure_cote_fr": 1.81,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -5963,8 +8391,8 @@
      "cote_minimum": 4.41,
      "cote_moyenne_marche": 3.92,
      "cote_winamax": 3.5,
-     "meilleure_cote_fr": 3.7,
-     "meilleur_operateur": "Unibet"
+     "meilleure_cote_fr": 3.78,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -5976,8 +8404,8 @@
      "cote_minimum": 3.74,
      "cote_moyenne_marche": 3.32,
      "cote_winamax": 3.15,
-     "meilleure_cote_fr": 3.2,
-     "meilleur_operateur": "PMU"
+     "meilleure_cote_fr": 3.23,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -5988,9 +8416,9 @@
      "cote_juste": 2.08,
      "cote_minimum": 2.18,
      "cote_moyenne_marche": 1.94,
-     "cote_winamax": 1.86,
-     "meilleure_cote_fr": 1.87,
-     "meilleur_operateur": "PMU"
+     "cote_winamax": 1.88,
+     "meilleure_cote_fr": 1.9,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "1N",
@@ -6308,8 +8736,8 @@
      "cote_juste": 2.05,
      "cote_minimum": 2.15,
      "cote_moyenne_marche": 1.91,
-     "cote_winamax": 1.82,
-     "meilleure_cote_fr": 1.84,
+     "cote_winamax": 1.84,
+     "meilleure_cote_fr": 1.86,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -6322,8 +8750,8 @@
      "cote_minimum": 3.86,
      "cote_moyenne_marche": 3.43,
      "cote_winamax": 3.2,
-     "meilleure_cote_fr": 3.25,
-     "meilleur_operateur": "PMU"
+     "meilleure_cote_fr": 3.33,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -6335,8 +8763,8 @@
      "cote_minimum": 4.38,
      "cote_moyenne_marche": 3.89,
      "cote_winamax": 3.5,
-     "meilleure_cote_fr": 3.75,
-     "meilleur_operateur": "Unibet"
+     "meilleure_cote_fr": 3.83,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "1N",
@@ -6654,8 +9082,8 @@
      "cote_juste": 2.57,
      "cote_minimum": 2.7,
      "cote_moyenne_marche": 2.4,
-     "cote_winamax": null,
-     "meilleure_cote_fr": 2.27,
+     "cote_winamax": 2.4,
+     "meilleure_cote_fr": 2.47,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -6667,9 +9095,9 @@
      "cote_juste": 3.51,
      "cote_minimum": 3.69,
      "cote_moyenne_marche": 3.28,
-     "cote_winamax": null,
-     "meilleure_cote_fr": 3.2,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 3.1,
+     "meilleure_cote_fr": 3.18,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -6680,8 +9108,8 @@
      "cote_juste": 3.06,
      "cote_minimum": 3.22,
      "cote_moyenne_marche": 2.86,
-     "cote_winamax": null,
-     "meilleure_cote_fr": 2.75,
+     "cote_winamax": 2.45,
+     "meilleure_cote_fr": 2.63,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -7001,8 +9429,8 @@
      "cote_minimum": 1.87,
      "cote_moyenne_marche": 1.66,
      "cote_winamax": 1.56,
-     "meilleure_cote_fr": 1.57,
-     "meilleur_operateur": "PMU"
+     "meilleure_cote_fr": 1.58,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "N",
@@ -7013,9 +9441,9 @@
      "cote_juste": 4.22,
      "cote_minimum": 4.43,
      "cote_moyenne_marche": 3.94,
-     "cote_winamax": 3.7,
-     "meilleure_cote_fr": 3.8,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 3.75,
+     "meilleure_cote_fr": 3.9,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -7026,9 +9454,9 @@
      "cote_juste": 5.0,
      "cote_minimum": 5.25,
      "cote_moyenne_marche": 4.67,
-     "cote_winamax": 4.1,
-     "meilleure_cote_fr": 4.6,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 4.2,
+     "meilleure_cote_fr": 4.7,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "1N",
@@ -7347,7 +9775,7 @@
      "cote_minimum": 2.5,
      "cote_moyenne_marche": 2.23,
      "cote_winamax": 2.05,
-     "meilleure_cote_fr": 2.1,
+     "meilleure_cote_fr": 2.12,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -7360,8 +9788,8 @@
      "cote_minimum": 3.41,
      "cote_moyenne_marche": 3.04,
      "cote_winamax": 2.9,
-     "meilleure_cote_fr": 2.95,
-     "meilleur_operateur": "PMU"
+     "meilleure_cote_fr": 3.03,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -7373,8 +9801,8 @@
      "cote_minimum": 3.85,
      "cote_moyenne_marche": 3.43,
      "cote_winamax": 3.15,
-     "meilleure_cote_fr": 3.3,
-     "meilleur_operateur": "Unibet"
+     "meilleure_cote_fr": 3.38,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "1N",
@@ -7693,7 +10121,7 @@
      "cote_minimum": 1.91,
      "cote_moyenne_marche": 1.7,
      "cote_winamax": 1.62,
-     "meilleure_cote_fr": 1.65,
+     "meilleure_cote_fr": 1.66,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -7705,9 +10133,9 @@
      "cote_juste": 4.23,
      "cote_minimum": 4.44,
      "cote_moyenne_marche": 3.95,
-     "cote_winamax": 3.7,
-     "meilleure_cote_fr": 3.8,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 3.75,
+     "meilleure_cote_fr": 3.88,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -7718,7 +10146,7 @@
      "cote_juste": 4.66,
      "cote_minimum": 4.89,
      "cote_moyenne_marche": 4.35,
-     "cote_winamax": 3.65,
+     "cote_winamax": 3.7,
      "meilleure_cote_fr": 4.2,
      "meilleur_operateur": "PMU"
     },
@@ -8038,8 +10466,8 @@
      "cote_juste": 1.63,
      "cote_minimum": 1.71,
      "cote_moyenne_marche": 1.52,
-     "cote_winamax": 1.46,
-     "meilleure_cote_fr": 1.47,
+     "cote_winamax": 1.49,
+     "meilleure_cote_fr": 1.51,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -8051,9 +10479,9 @@
      "cote_juste": 4.56,
      "cote_minimum": 4.79,
      "cote_moyenne_marche": 4.26,
-     "cote_winamax": 3.95,
-     "meilleure_cote_fr": 4.05,
-     "meilleur_operateur": "Unibet"
+     "cote_winamax": 4.0,
+     "meilleure_cote_fr": 4.2,
+     "meilleur_operateur": "Betclic"
     },
     {
      "marche": "2",
@@ -8064,8 +10492,8 @@
      "cote_juste": 6.03,
      "cote_minimum": 6.33,
      "cote_moyenne_marche": 5.63,
-     "cote_winamax": 4.6,
-     "meilleure_cote_fr": 5.4,
+     "cote_winamax": 4.4,
+     "meilleure_cote_fr": 5.5,
      "meilleur_operateur": "PMU"
     },
     {
@@ -16472,8 +18900,8 @@
      "cote_juste": 2.01,
      "cote_minimum": 2.11,
      "cote_moyenne_marche": 1.84,
-     "cote_winamax": 1.76,
-     "meilleure_cote_fr": 1.77,
+     "cote_winamax": 1.72,
+     "meilleure_cote_fr": 1.76,
      "meilleur_operateur": "PMU"
     },
     {
@@ -16485,8 +18913,8 @@
      "cote_juste": 3.8,
      "cote_minimum": 3.99,
      "cote_moyenne_marche": 3.48,
-     "cote_winamax": 3.3,
-     "meilleure_cote_fr": 3.53,
+     "cote_winamax": 3.45,
+     "meilleure_cote_fr": 3.65,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -16498,8 +18926,8 @@
      "cote_juste": 4.18,
      "cote_minimum": 4.39,
      "cote_moyenne_marche": 3.83,
-     "cote_winamax": 3.45,
-     "meilleure_cote_fr": 3.85,
+     "cote_winamax": 3.6,
+     "meilleure_cote_fr": 4.0,
      "meilleur_operateur": "Betclic"
     },
     {
@@ -16792,6 +19220,3466 @@
    "signaux": ""
   },
   {
+   "match": "Modena - Palermo",
+   "championnat": "Italie - Serie B",
+   "div": "I2",
+   "coup_envoi": "2026-12-27 12:30",
+   "buts_attendus": {
+    "dom": 1.51,
+    "ext": 1.15
+   },
+   "lambda_boost": {
+    "dom": 1.513,
+    "ext": 1.221,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 4.3,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.4637,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4229,
+     "proba": 0.4229,
+     "cote_juste": 2.36,
+     "cote_minimum": 2.48,
+     "cote_moyenne_marche": 2.17,
+     "cote_winamax": 2.05,
+     "meilleure_cote_fr": 2.07,
+     "meilleur_operateur": "NetBet"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2612,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2895,
+     "proba": 0.2895,
+     "cote_juste": 3.45,
+     "cote_minimum": 3.63,
+     "cote_moyenne_marche": 3.17,
+     "cote_winamax": 3.1,
+     "meilleure_cote_fr": 3.1,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.2709,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2877,
+     "proba": 0.2877,
+     "cote_juste": 3.48,
+     "cote_minimum": 3.65,
+     "cote_moyenne_marche": 3.19,
+     "cote_winamax": 2.85,
+     "meilleure_cote_fr": 3.27,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.7291,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7123,
+     "proba": 0.7123,
+     "cote_juste": 1.4,
+     "cote_minimum": 1.47,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7388,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7105,
+     "proba": 0.7105,
+     "cote_juste": 1.41,
+     "cote_minimum": 1.48,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.5363,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5771,
+     "proba": 0.5771,
+     "cote_juste": 1.73,
+     "cote_minimum": 1.82,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.7724,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7724,
+     "cote_juste": 1.29,
+     "cote_minimum": 1.36,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.2276,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2276,
+     "cote_juste": 4.39,
+     "cote_minimum": 4.61,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5416,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5188,
+     "proba": 0.5188,
+     "cote_juste": 1.93,
+     "cote_minimum": 2.02,
+     "cote_moyenne_marche": 1.79
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4584,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4812,
+     "proba": 0.4812,
+     "cote_juste": 2.08,
+     "cote_minimum": 2.18,
+     "cote_moyenne_marche": 1.93
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3086,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3086,
+     "cote_juste": 3.24,
+     "cote_minimum": 3.4,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6914,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6914,
+     "cote_juste": 1.45,
+     "cote_minimum": 1.52,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5628,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5628,
+     "cote_juste": 1.78,
+     "cote_minimum": 1.87,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4372,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4372,
+     "cote_juste": 2.29,
+     "cote_minimum": 2.4,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.8056,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8056,
+     "cote_juste": 1.24,
+     "cote_minimum": 1.3,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.4757,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4757,
+     "cote_juste": 2.1,
+     "cote_minimum": 2.21,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.6964,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6964,
+     "cote_juste": 1.44,
+     "cote_minimum": 1.51,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.3431,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3431,
+     "cote_juste": 2.91,
+     "cote_minimum": 3.06,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.316,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.316,
+     "cote_juste": 3.16,
+     "cote_minimum": 3.32,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.5752,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5752,
+     "cote_juste": 1.74,
+     "cote_minimum": 1.83,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.4248,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4248,
+     "cote_juste": 2.35,
+     "cote_minimum": 2.47,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.4555,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4555,
+     "cote_juste": 2.2,
+     "cote_minimum": 2.31,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.5445,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5445,
+     "cote_juste": 1.84,
+     "cote_minimum": 1.93,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.3361,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3361,
+     "cote_juste": 2.98,
+     "cote_minimum": 3.12,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.6639,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6639,
+     "cote_juste": 1.51,
+     "cote_minimum": 1.58,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.603,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.603,
+     "cote_juste": 1.66,
+     "cote_minimum": 1.74,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.397,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.397,
+     "cote_juste": 2.52,
+     "cote_minimum": 2.64,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4257,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4257,
+     "cote_juste": 2.35,
+     "cote_minimum": 2.47,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5743,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5743,
+     "cote_juste": 1.74,
+     "cote_minimum": 1.83,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "VNVVNVVDVV",
+     "bm": 1.7,
+     "be": 0.4,
+     "marque": 9,
+     "encaisse": 4,
+     "o15": 8,
+     "u35": 10,
+     "o25": 3,
+     "btts": 3
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "NVNDVVNNVV",
+     "bm": 2.5,
+     "be": 1.3,
+     "marque": 10,
+     "encaisse": 7,
+     "o15": 9,
+     "u35": 3,
+     "o25": 8,
+     "btts": 7
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Arezzo - Vicenza",
+   "championnat": "Italie - Serie B",
+   "div": "I2",
+   "coup_envoi": "2026-12-27 15:00",
+   "buts_attendus": {
+    "dom": 1.63,
+    "ext": 0.98
+   },
+   "lambda_boost": {
+    "dom": 1.353,
+    "ext": 1.059,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 4.5,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.5353,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4238,
+     "proba": 0.4238,
+     "cote_juste": 2.36,
+     "cote_minimum": 2.48,
+     "cote_moyenne_marche": 2.16,
+     "cote_winamax": 2.05,
+     "meilleure_cote_fr": 2.06,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2553,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2953,
+     "proba": 0.2953,
+     "cote_juste": 3.39,
+     "cote_minimum": 3.56,
+     "cote_moyenne_marche": 3.1,
+     "cote_winamax": 2.95,
+     "meilleure_cote_fr": 3.0,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.2089,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2808,
+     "proba": 0.2808,
+     "cote_juste": 3.56,
+     "cote_minimum": 3.74,
+     "cote_moyenne_marche": 3.26,
+     "cote_winamax": 3.05,
+     "meilleure_cote_fr": 3.3,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.7912,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7192,
+     "proba": 0.7192,
+     "cote_juste": 1.39,
+     "cote_minimum": 1.46,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7447,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7047,
+     "proba": 0.7047,
+     "cote_juste": 1.42,
+     "cote_minimum": 1.49,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.4648,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5762,
+     "proba": 0.5762,
+     "cote_juste": 1.74,
+     "cote_minimum": 1.82,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.7676,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7676,
+     "cote_juste": 1.3,
+     "cote_minimum": 1.37,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.2324,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2324,
+     "cote_juste": 4.3,
+     "cote_minimum": 4.52,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5339,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4362,
+     "proba": 0.4362,
+     "cote_juste": 2.29,
+     "cote_minimum": 2.41,
+     "cote_moyenne_marche": 2.12
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4661,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5638,
+     "proba": 0.5638,
+     "cote_juste": 1.77,
+     "cote_minimum": 1.86,
+     "cote_moyenne_marche": 1.64
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3015,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3015,
+     "cote_juste": 3.32,
+     "cote_minimum": 3.48,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6985,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6985,
+     "cote_juste": 1.43,
+     "cote_minimum": 1.5,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5474,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5474,
+     "cote_juste": 1.83,
+     "cote_minimum": 1.92,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4526,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4526,
+     "cote_juste": 2.21,
+     "cote_minimum": 2.32,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.8248,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8248,
+     "cote_juste": 1.21,
+     "cote_minimum": 1.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.5075,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5075,
+     "cote_juste": 1.97,
+     "cote_minimum": 2.07,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.646,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.646,
+     "cote_juste": 1.55,
+     "cote_minimum": 1.63,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.2929,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2929,
+     "cote_juste": 3.41,
+     "cote_minimum": 3.58,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.3748,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3748,
+     "cote_juste": 2.67,
+     "cote_minimum": 2.8,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.614,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.614,
+     "cote_juste": 1.63,
+     "cote_minimum": 1.71,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.386,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.386,
+     "cote_juste": 2.59,
+     "cote_minimum": 2.72,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.5002,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5002,
+     "cote_juste": 2.0,
+     "cote_minimum": 2.1,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.4998,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4998,
+     "cote_juste": 2.0,
+     "cote_minimum": 2.1,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.3803,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3803,
+     "cote_juste": 2.63,
+     "cote_minimum": 2.76,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.6197,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6197,
+     "cote_juste": 1.61,
+     "cote_minimum": 1.69,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.6132,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6132,
+     "cote_juste": 1.63,
+     "cote_minimum": 1.71,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.3868,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3868,
+     "cote_juste": 2.59,
+     "cote_minimum": 2.71,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4369,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4369,
+     "cote_juste": 2.29,
+     "cote_minimum": 2.4,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5631,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5631,
+     "cote_juste": 1.78,
+     "cote_minimum": 1.86,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "DNDNDVDVVN",
+     "bm": 0.7,
+     "be": 1.2,
+     "marque": 6,
+     "encaisse": 7,
+     "o15": 6,
+     "u35": 10,
+     "o25": 4,
+     "btts": 4
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "DDDNDNNDDD",
+     "bm": 0.9,
+     "be": 2.1,
+     "marque": 8,
+     "encaisse": 10,
+     "o15": 8,
+     "u35": 6,
+     "o25": 6,
+     "btts": 8
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Catanzaro - Empoli",
+   "championnat": "Italie - Serie B",
+   "div": "I2",
+   "coup_envoi": "2026-12-27 15:00",
+   "buts_attendus": {
+    "dom": 1.98,
+    "ext": 1.11
+   },
+   "lambda_boost": {
+    "dom": 1.769,
+    "ext": 1.114,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 4.6,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.5852,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5183,
+     "proba": 0.5183,
+     "cote_juste": 1.93,
+     "cote_minimum": 2.03,
+     "cote_moyenne_marche": 1.77,
+     "cote_winamax": 1.7,
+     "meilleure_cote_fr": 1.7,
+     "meilleur_operateur": "Winamax"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2325,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2534,
+     "proba": 0.2534,
+     "cote_juste": 3.95,
+     "cote_minimum": 4.14,
+     "cote_moyenne_marche": 3.62,
+     "cote_winamax": 3.4,
+     "meilleure_cote_fr": 3.53,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.1912,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2282,
+     "proba": 0.2282,
+     "cote_juste": 4.38,
+     "cote_minimum": 4.6,
+     "cote_moyenne_marche": 4.02,
+     "cote_winamax": 3.55,
+     "meilleure_cote_fr": 3.9,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.8088,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7718,
+     "proba": 0.7718,
+     "cote_juste": 1.3,
+     "cote_minimum": 1.36,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7677,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7466,
+     "proba": 0.7466,
+     "cote_juste": 1.34,
+     "cote_minimum": 1.41,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.4149,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4817,
+     "proba": 0.4817,
+     "cote_juste": 2.08,
+     "cote_minimum": 2.18,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.8077,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8077,
+     "cote_juste": 1.24,
+     "cote_minimum": 1.3,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.1923,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1923,
+     "cote_juste": 5.2,
+     "cote_minimum": 5.46,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5996,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.552,
+     "proba": 0.552,
+     "cote_juste": 1.81,
+     "cote_minimum": 1.9,
+     "cote_moyenne_marche": 1.68
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4005,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.448,
+     "proba": 0.448,
+     "cote_juste": 2.23,
+     "cote_minimum": 2.34,
+     "cote_moyenne_marche": 2.07
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.364,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.364,
+     "cote_juste": 2.75,
+     "cote_minimum": 2.88,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.636,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.636,
+     "cote_juste": 1.57,
+     "cote_minimum": 1.65,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5859,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5859,
+     "cote_juste": 1.71,
+     "cote_minimum": 1.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4141,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4141,
+     "cote_juste": 2.41,
+     "cote_minimum": 2.54,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.871,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.871,
+     "cote_juste": 1.15,
+     "cote_minimum": 1.21,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.5927,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5927,
+     "cote_juste": 1.69,
+     "cote_minimum": 1.77,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.6859,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6859,
+     "cote_juste": 1.46,
+     "cote_minimum": 1.53,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.3322,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3322,
+     "cote_juste": 3.01,
+     "cote_minimum": 3.16,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.3282,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3282,
+     "cote_juste": 3.05,
+     "cote_minimum": 3.2,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6307,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6307,
+     "cote_juste": 1.59,
+     "cote_minimum": 1.66,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3693,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3693,
+     "cote_juste": 2.71,
+     "cote_minimum": 2.84,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.5195,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5195,
+     "cote_juste": 1.92,
+     "cote_minimum": 2.02,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.4805,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4805,
+     "cote_juste": 2.08,
+     "cote_minimum": 2.19,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.3997,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3997,
+     "cote_juste": 2.5,
+     "cote_minimum": 2.63,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.6003,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6003,
+     "cote_juste": 1.67,
+     "cote_minimum": 1.75,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.6285,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6285,
+     "cote_juste": 1.59,
+     "cote_minimum": 1.67,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.3715,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3715,
+     "cote_juste": 2.69,
+     "cote_minimum": 2.83,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4538,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4538,
+     "cote_juste": 2.2,
+     "cote_minimum": 2.31,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5462,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5462,
+     "cote_juste": 1.83,
+     "cote_minimum": 1.92,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "NNDVVVNVDN",
+     "bm": 1.5,
+     "be": 1.0,
+     "marque": 8,
+     "encaisse": 10,
+     "o15": 8,
+     "u35": 7,
+     "o25": 4,
+     "btts": 8
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "DNNDDNNDDV",
+     "bm": 1.3,
+     "be": 2.1,
+     "marque": 7,
+     "encaisse": 9,
+     "o15": 9,
+     "u35": 5,
+     "o25": 6,
+     "btts": 6
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Cremonese - Ascoli",
+   "championnat": "Italie - Serie B",
+   "div": "I2",
+   "coup_envoi": "2026-12-27 15:00",
+   "buts_attendus": {
+    "dom": 1.63,
+    "ext": 1.31
+   },
+   "lambda_boost": {
+    "dom": 1.644,
+    "ext": 1.249,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 4.1,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.4574,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4565,
+     "proba": 0.4565,
+     "cote_juste": 2.19,
+     "cote_minimum": 2.3,
+     "cote_moyenne_marche": 2.01,
+     "cote_winamax": 1.92,
+     "meilleure_cote_fr": 1.92,
+     "meilleur_operateur": "Winamax"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2521,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2637,
+     "proba": 0.2637,
+     "cote_juste": 3.79,
+     "cote_minimum": 3.98,
+     "cote_moyenne_marche": 3.48,
+     "cote_winamax": 3.3,
+     "meilleure_cote_fr": 3.4,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.29,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2798,
+     "proba": 0.2798,
+     "cote_juste": 3.57,
+     "cote_minimum": 3.75,
+     "cote_moyenne_marche": 3.28,
+     "cote_winamax": 2.95,
+     "meilleure_cote_fr": 3.3,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.71,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7202,
+     "proba": 0.7202,
+     "cote_juste": 1.39,
+     "cote_minimum": 1.46,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.748,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7363,
+     "proba": 0.7363,
+     "cote_juste": 1.36,
+     "cote_minimum": 1.43,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.5427,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5435,
+     "proba": 0.5435,
+     "cote_juste": 1.84,
+     "cote_minimum": 1.93,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.7954,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7954,
+     "cote_juste": 1.26,
+     "cote_minimum": 1.32,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.2046,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2046,
+     "cote_juste": 4.89,
+     "cote_minimum": 5.13,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.579,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5547,
+     "proba": 0.5547,
+     "cote_juste": 1.8,
+     "cote_minimum": 1.89,
+     "cote_moyenne_marche": 1.67
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.421,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4453,
+     "proba": 0.4453,
+     "cote_juste": 2.25,
+     "cote_minimum": 2.36,
+     "cote_moyenne_marche": 2.08
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3439,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3439,
+     "cote_juste": 2.91,
+     "cote_minimum": 3.05,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6561,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6561,
+     "cote_juste": 1.52,
+     "cote_minimum": 1.6,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5896,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5896,
+     "cote_juste": 1.7,
+     "cote_minimum": 1.78,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4104,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4104,
+     "cote_juste": 2.44,
+     "cote_minimum": 2.56,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.8244,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8244,
+     "cote_juste": 1.21,
+     "cote_minimum": 1.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.5068,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5068,
+     "cote_juste": 1.97,
+     "cote_minimum": 2.07,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.7357,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7357,
+     "cote_juste": 1.36,
+     "cote_minimum": 1.43,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.3864,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3864,
+     "cote_juste": 2.59,
+     "cote_minimum": 2.72,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.2704,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2704,
+     "cote_juste": 3.7,
+     "cote_minimum": 3.88,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6035,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6035,
+     "cote_juste": 1.66,
+     "cote_minimum": 1.74,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3965,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3965,
+     "cote_juste": 2.52,
+     "cote_minimum": 2.65,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.488,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.488,
+     "cote_juste": 2.05,
+     "cote_minimum": 2.15,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.512,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.512,
+     "cote_juste": 1.95,
+     "cote_minimum": 2.05,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.3682,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3682,
+     "cote_juste": 2.72,
+     "cote_minimum": 2.85,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.6318,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6318,
+     "cote_juste": 1.58,
+     "cote_minimum": 1.66,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.584,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.584,
+     "cote_juste": 1.71,
+     "cote_minimum": 1.8,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.416,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.416,
+     "cote_juste": 2.4,
+     "cote_minimum": 2.52,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4051,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4051,
+     "cote_juste": 2.47,
+     "cote_minimum": 2.59,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5949,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5949,
+     "cote_juste": 1.68,
+     "cote_minimum": 1.77,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "VVVDDVNNNN",
+     "bm": 1.7,
+     "be": 1.1,
+     "marque": 8,
+     "encaisse": 8,
+     "o15": 8,
+     "u35": 6,
+     "o25": 5,
+     "btts": 6
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "VNNNDVNNND",
+     "bm": 1.4,
+     "be": 1.6,
+     "marque": 8,
+     "encaisse": 7,
+     "o15": 9,
+     "u35": 6,
+     "o25": 4,
+     "btts": 6
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Mantova - Padova",
+   "championnat": "Italie - Serie B",
+   "div": "I2",
+   "coup_envoi": "2026-12-27 15:00",
+   "buts_attendus": {
+    "dom": 2.01,
+    "ext": 0.81
+   },
+   "lambda_boost": {
+    "dom": 2.044,
+    "ext": 0.95,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 4.7,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.6648,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.623,
+     "proba": 0.623,
+     "cote_juste": 1.61,
+     "cote_minimum": 1.69,
+     "cote_moyenne_marche": 1.47,
+     "cote_winamax": 1.44,
+     "meilleure_cote_fr": 1.44,
+     "meilleur_operateur": "Winamax"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2237,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2155,
+     "proba": 0.2155,
+     "cote_juste": 4.64,
+     "cote_minimum": 4.87,
+     "cote_moyenne_marche": 4.25,
+     "cote_winamax": 4.0,
+     "meilleure_cote_fr": 4.4,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.1264,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.1615,
+     "proba": 0.1615,
+     "cote_juste": 6.19,
+     "cote_minimum": 6.5,
+     "cote_moyenne_marche": 5.67,
+     "cote_winamax": 4.8,
+     "meilleure_cote_fr": 5.3,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.8737,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.8385,
+     "proba": 0.8385,
+     "cote_juste": 1.19,
+     "cote_minimum": 1.25,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7765,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7845,
+     "proba": 0.7845,
+     "cote_juste": 1.27,
+     "cote_minimum": 1.34,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.3354,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.377,
+     "proba": 0.377,
+     "cote_juste": 2.65,
+     "cote_minimum": 2.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.7862,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7862,
+     "cote_juste": 1.27,
+     "cote_minimum": 1.34,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.2138,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2138,
+     "cote_juste": 4.68,
+     "cote_minimum": 4.91,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5639,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5763,
+     "proba": 0.5763,
+     "cote_juste": 1.74,
+     "cote_minimum": 1.82,
+     "cote_moyenne_marche": 1.61
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4361,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4237,
+     "proba": 0.4237,
+     "cote_juste": 2.36,
+     "cote_minimum": 2.48,
+     "cote_moyenne_marche": 2.19
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3295,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3295,
+     "cote_juste": 3.04,
+     "cote_minimum": 3.19,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6705,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6705,
+     "cote_juste": 1.49,
+     "cote_minimum": 1.57,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.537,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.537,
+     "cote_juste": 1.86,
+     "cote_minimum": 1.96,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.463,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.463,
+     "cote_juste": 2.16,
+     "cote_minimum": 2.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.8744,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8744,
+     "cote_juste": 1.14,
+     "cote_minimum": 1.2,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.5995,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5995,
+     "cote_juste": 1.67,
+     "cote_minimum": 1.75,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.5872,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5872,
+     "cote_juste": 1.7,
+     "cote_minimum": 1.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.241,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.241,
+     "cote_juste": 4.15,
+     "cote_minimum": 4.36,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.4433,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4433,
+     "cote_juste": 2.26,
+     "cote_minimum": 2.37,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6511,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6511,
+     "cote_juste": 1.54,
+     "cote_minimum": 1.61,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3489,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3489,
+     "cote_juste": 2.87,
+     "cote_minimum": 3.01,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.5434,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5434,
+     "cote_juste": 1.84,
+     "cote_minimum": 1.93,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.4566,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4566,
+     "cote_juste": 2.19,
+     "cote_minimum": 2.3,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.424,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.424,
+     "cote_juste": 2.36,
+     "cote_minimum": 2.48,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.576,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.576,
+     "cote_juste": 1.74,
+     "cote_minimum": 1.82,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.6361,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6361,
+     "cote_juste": 1.57,
+     "cote_minimum": 1.65,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.3639,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3639,
+     "cote_juste": 2.75,
+     "cote_minimum": 2.89,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4623,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4623,
+     "cote_juste": 2.16,
+     "cote_minimum": 2.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5377,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5377,
+     "cote_juste": 1.86,
+     "cote_minimum": 1.95,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "DNNDVVNVNV",
+     "bm": 1.6,
+     "be": 1.2,
+     "marque": 8,
+     "encaisse": 7,
+     "o15": 9,
+     "u35": 7,
+     "o25": 5,
+     "btts": 6
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "VNNNDDNDDV",
+     "bm": 1.2,
+     "be": 1.5,
+     "marque": 9,
+     "encaisse": 8,
+     "o15": 10,
+     "u35": 8,
+     "o25": 5,
+     "btts": 7
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Sudtirol - Carrarese",
+   "championnat": "Italie - Serie B",
+   "div": "I2",
+   "coup_envoi": "2026-12-27 15:00",
+   "buts_attendus": {
+    "dom": 0.96,
+    "ext": 0.94
+   },
+   "lambda_boost": {
+    "dom": 1.176,
+    "ext": 1.197,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 4.1,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.352,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3354,
+     "proba": 0.3354,
+     "cote_juste": 2.98,
+     "cote_minimum": 3.13,
+     "cote_moyenne_marche": 2.73,
+     "cote_winamax": 2.7,
+     "meilleure_cote_fr": 2.85,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.305,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3191,
+     "proba": 0.3191,
+     "cote_juste": 3.13,
+     "cote_minimum": 3.29,
+     "cote_moyenne_marche": 2.87,
+     "cote_winamax": 2.6,
+     "meilleure_cote_fr": 2.85,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.3182,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3455,
+     "proba": 0.3455,
+     "cote_juste": 2.89,
+     "cote_minimum": 3.04,
+     "cote_moyenne_marche": 2.65,
+     "cote_winamax": 2.5,
+     "meilleure_cote_fr": 2.53,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.6818,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6545,
+     "proba": 0.6545,
+     "cote_juste": 1.53,
+     "cote_minimum": 1.6,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.6946,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6809,
+     "proba": 0.6809,
+     "cote_juste": 1.47,
+     "cote_minimum": 1.54,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.648,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6646,
+     "proba": 0.6646,
+     "cote_juste": 1.5,
+     "cote_minimum": 1.58,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.6912,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6912,
+     "cote_juste": 1.45,
+     "cote_minimum": 1.52,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.3088,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3088,
+     "cote_juste": 3.24,
+     "cote_minimum": 3.4,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.4185,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4286,
+     "proba": 0.4286,
+     "cote_juste": 2.33,
+     "cote_minimum": 2.45,
+     "cote_moyenne_marche": 2.16
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.5815,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5714,
+     "proba": 0.5714,
+     "cote_juste": 1.75,
+     "cote_minimum": 1.84,
+     "cote_moyenne_marche": 1.62
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.2039,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2039,
+     "cote_juste": 4.91,
+     "cote_minimum": 5.15,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.7961,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7961,
+     "cote_juste": 1.26,
+     "cote_minimum": 1.32,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.4827,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4827,
+     "cote_juste": 2.07,
+     "cote_minimum": 2.18,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.5173,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5173,
+     "cote_juste": 1.93,
+     "cote_minimum": 2.03,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.679,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.679,
+     "cote_juste": 1.47,
+     "cote_minimum": 1.55,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.3054,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3054,
+     "cote_juste": 3.27,
+     "cote_minimum": 3.44,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.6335,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6335,
+     "cote_juste": 1.58,
+     "cote_minimum": 1.66,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.2813,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2813,
+     "cote_juste": 3.55,
+     "cote_minimum": 3.73,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.3894,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3894,
+     "cote_juste": 2.57,
+     "cote_minimum": 2.7,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.5865,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5865,
+     "cote_juste": 1.71,
+     "cote_minimum": 1.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.4135,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4135,
+     "cote_juste": 2.42,
+     "cote_minimum": 2.54,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.4685,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4685,
+     "cote_juste": 2.13,
+     "cote_minimum": 2.24,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.5315,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5315,
+     "cote_juste": 1.88,
+     "cote_minimum": 1.98,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.3488,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3488,
+     "cote_juste": 2.87,
+     "cote_minimum": 3.01,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.6512,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6512,
+     "cote_juste": 1.54,
+     "cote_minimum": 1.61,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.5822,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5822,
+     "cote_juste": 1.72,
+     "cote_minimum": 1.8,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.4178,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4178,
+     "cote_juste": 2.39,
+     "cote_minimum": 2.51,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4032,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4032,
+     "cote_juste": 2.48,
+     "cote_minimum": 2.6,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5968,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5968,
+     "cote_juste": 1.68,
+     "cote_minimum": 1.76,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "DNNVDDNVVV",
+     "bm": 1.0,
+     "be": 1.2,
+     "marque": 8,
+     "encaisse": 6,
+     "o15": 7,
+     "u35": 8,
+     "o25": 2,
+     "btts": 4
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "VDDVVVVVNN",
+     "bm": 1.4,
+     "be": 0.9,
+     "marque": 8,
+     "encaisse": 6,
+     "o15": 7,
+     "u35": 8,
+     "o25": 4,
+     "btts": 4
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Virtus Entella - Benevento",
+   "championnat": "Italie - Serie B",
+   "div": "I2",
+   "coup_envoi": "2026-12-27 15:00",
+   "buts_attendus": {
+    "dom": 1.0,
+    "ext": 1.43
+   },
+   "lambda_boost": {
+    "dom": 1.059,
+    "ext": 1.399,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 4.6,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.268,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.273,
+     "proba": 0.273,
+     "cote_juste": 3.66,
+     "cote_minimum": 3.85,
+     "cote_moyenne_marche": 3.36,
+     "cote_winamax": 3.1,
+     "meilleure_cote_fr": 3.35,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2696,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2903,
+     "proba": 0.2903,
+     "cote_juste": 3.45,
+     "cote_minimum": 3.62,
+     "cote_moyenne_marche": 3.16,
+     "cote_winamax": 3.0,
+     "meilleure_cote_fr": 3.0,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.4554,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4368,
+     "proba": 0.4368,
+     "cote_juste": 2.29,
+     "cote_minimum": 2.4,
+     "cote_moyenne_marche": 2.1,
+     "cote_winamax": 2.0,
+     "meilleure_cote_fr": 2.03,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.5446,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5632,
+     "proba": 0.5632,
+     "cote_juste": 1.78,
+     "cote_minimum": 1.86,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7303,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7097,
+     "proba": 0.7097,
+     "cote_juste": 1.41,
+     "cote_minimum": 1.48,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.7319,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.727,
+     "proba": 0.727,
+     "cote_juste": 1.38,
+     "cote_minimum": 1.44,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.7503,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7503,
+     "cote_juste": 1.33,
+     "cote_minimum": 1.4,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.2497,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2497,
+     "cote_juste": 4.0,
+     "cote_minimum": 4.2,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5067,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.448,
+     "proba": 0.448,
+     "cote_juste": 2.23,
+     "cote_minimum": 2.34,
+     "cote_moyenne_marche": 2.07
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4933,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.552,
+     "proba": 0.552,
+     "cote_juste": 1.81,
+     "cote_minimum": 1.9,
+     "cote_moyenne_marche": 1.68
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.2771,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2771,
+     "cote_juste": 3.61,
+     "cote_minimum": 3.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.7229,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7229,
+     "cote_juste": 1.38,
+     "cote_minimum": 1.45,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5366,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5366,
+     "cote_juste": 1.86,
+     "cote_minimum": 1.96,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4634,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4634,
+     "cote_juste": 2.16,
+     "cote_minimum": 2.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.6908,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6908,
+     "cote_juste": 1.45,
+     "cote_minimum": 1.52,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.3189,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3189,
+     "cote_juste": 3.14,
+     "cote_minimum": 3.29,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.7618,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7618,
+     "cote_juste": 1.31,
+     "cote_minimum": 1.38,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.4178,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4178,
+     "cote_juste": 2.39,
+     "cote_minimum": 2.51,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.2403,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2403,
+     "cote_juste": 4.16,
+     "cote_minimum": 4.37,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.5862,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5862,
+     "cote_juste": 1.71,
+     "cote_minimum": 1.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.4138,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4138,
+     "cote_juste": 2.42,
+     "cote_minimum": 2.54,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.4681,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4681,
+     "cote_juste": 2.14,
+     "cote_minimum": 2.24,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.5319,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5319,
+     "cote_juste": 1.88,
+     "cote_minimum": 1.97,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.3485,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3485,
+     "cote_juste": 2.87,
+     "cote_minimum": 3.01,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.6515,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6515,
+     "cote_juste": 1.53,
+     "cote_minimum": 1.61,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.6226,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6226,
+     "cote_juste": 1.61,
+     "cote_minimum": 1.69,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.3774,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3774,
+     "cote_juste": 2.65,
+     "cote_minimum": 2.78,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4472,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4472,
+     "cote_juste": 2.24,
+     "cote_minimum": 2.35,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5528,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5528,
+     "cote_juste": 1.81,
+     "cote_minimum": 1.9,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "NDDDVDNDDD",
+     "bm": 0.5,
+     "be": 1.9,
+     "marque": 4,
+     "encaisse": 10,
+     "o15": 8,
+     "u35": 8,
+     "o25": 3,
+     "btts": 4
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "NDNDVDDVNV",
+     "bm": 1.7,
+     "be": 1.5,
+     "marque": 8,
+     "encaisse": 9,
+     "o15": 10,
+     "u35": 6,
+     "o25": 6,
+     "btts": 7
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Cesena - Pisa",
+   "championnat": "Italie - Serie B",
+   "div": "I2",
+   "coup_envoi": "2026-12-27 17:15",
+   "buts_attendus": {
+    "dom": 1.37,
+    "ext": 1.52
+   },
+   "lambda_boost": {
+    "dom": 1.242,
+    "ext": 1.559,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 3.3,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.348,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2913,
+     "proba": 0.2913,
+     "cote_juste": 3.43,
+     "cote_minimum": 3.6,
+     "cote_moyenne_marche": 3.14,
+     "cote_winamax": 2.9,
+     "meilleure_cote_fr": 3.15,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2557,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2731,
+     "proba": 0.2731,
+     "cote_juste": 3.66,
+     "cote_minimum": 3.85,
+     "cote_moyenne_marche": 3.35,
+     "cote_winamax": 3.2,
+     "meilleure_cote_fr": 3.2,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.3945,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4356,
+     "proba": 0.4356,
+     "cote_juste": 2.3,
+     "cote_minimum": 2.41,
+     "cote_moyenne_marche": 2.1,
+     "cote_winamax": 1.98,
+     "meilleure_cote_fr": 2.0,
+     "meilleur_operateur": "NetBet"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.6056,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5644,
+     "proba": 0.5644,
+     "cote_juste": 1.77,
+     "cote_minimum": 1.86,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7443,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7269,
+     "proba": 0.7269,
+     "cote_juste": 1.38,
+     "cote_minimum": 1.44,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.652,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7087,
+     "proba": 0.7087,
+     "cote_juste": 1.41,
+     "cote_minimum": 1.48,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.7914,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7914,
+     "cote_juste": 1.26,
+     "cote_minimum": 1.33,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.2087,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2087,
+     "cote_juste": 4.79,
+     "cote_minimum": 5.03,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5724,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5335,
+     "proba": 0.5335,
+     "cote_juste": 1.87,
+     "cote_minimum": 1.97,
+     "cote_moyenne_marche": 1.74
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4276,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4665,
+     "proba": 0.4665,
+     "cote_juste": 2.14,
+     "cote_minimum": 2.25,
+     "cote_moyenne_marche": 1.99
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3376,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3376,
+     "cote_juste": 2.96,
+     "cote_minimum": 3.11,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6624,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6624,
+     "cote_juste": 1.51,
+     "cote_minimum": 1.59,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5874,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5874,
+     "cote_juste": 1.7,
+     "cote_minimum": 1.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4126,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4126,
+     "cote_juste": 2.42,
+     "cote_minimum": 2.54,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.7788,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7788,
+     "cote_juste": 1.28,
+     "cote_minimum": 1.35,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.4345,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4345,
+     "cote_juste": 2.3,
+     "cote_minimum": 2.42,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.7801,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7801,
+     "cote_juste": 1.28,
+     "cote_minimum": 1.35,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.441,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.441,
+     "cote_juste": 2.27,
+     "cote_minimum": 2.38,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.2194,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2194,
+     "cote_juste": 4.56,
+     "cote_minimum": 4.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.7272,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7272,
+     "cote_juste": 1.38,
+     "cote_minimum": 1.44,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.2728,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2728,
+     "cote_juste": 3.67,
+     "cote_minimum": 3.85,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.6336,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6336,
+     "cote_juste": 1.58,
+     "cote_minimum": 1.66,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.3664,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3664,
+     "cote_juste": 2.73,
+     "cote_minimum": 2.87,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.5177,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5177,
+     "cote_juste": 1.93,
+     "cote_minimum": 2.03,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.4823,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4823,
+     "cote_juste": 2.07,
+     "cote_minimum": 2.18,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.5033,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5033,
+     "cote_juste": 1.99,
+     "cote_minimum": 2.09,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.4967,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4967,
+     "cote_juste": 2.01,
+     "cote_minimum": 2.11,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.3211,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3211,
+     "cote_juste": 3.11,
+     "cote_minimum": 3.27,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.6789,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6789,
+     "cote_juste": 1.47,
+     "cote_minimum": 1.55,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "VNVVVNDDDD",
+     "bm": 1.3,
+     "be": 1.1,
+     "marque": 7,
+     "encaisse": 8,
+     "o15": 8,
+     "u35": 9,
+     "o25": 3,
+     "btts": 5
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "NDNVNDVDND",
+     "bm": 1.1,
+     "be": 1.6,
+     "marque": 7,
+     "encaisse": 8,
+     "o15": 8,
+     "u35": 7,
+     "o25": 3,
+     "btts": 5
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Sampdoria - Verona",
+   "championnat": "Italie - Serie B",
+   "div": "I2",
+   "coup_envoi": "2026-12-27 19:30",
+   "buts_attendus": {
+    "dom": 1.21,
+    "ext": 1.21
+   },
+   "lambda_boost": {
+    "dom": 1.203,
+    "ext": 1.292,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 4.7,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.3678,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3291,
+     "proba": 0.3291,
+     "cote_juste": 3.04,
+     "cote_minimum": 3.19,
+     "cote_moyenne_marche": 2.78,
+     "cote_winamax": 2.7,
+     "meilleure_cote_fr": 2.8,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2751,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.299,
+     "proba": 0.299,
+     "cote_juste": 3.34,
+     "cote_minimum": 3.51,
+     "cote_moyenne_marche": 3.06,
+     "cote_winamax": 2.75,
+     "meilleure_cote_fr": 2.95,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.3464,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.3719,
+     "proba": 0.3719,
+     "cote_juste": 2.69,
+     "cote_minimum": 2.82,
+     "cote_moyenne_marche": 2.46,
+     "cote_winamax": 2.35,
+     "meilleure_cote_fr": 2.37,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.6536,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6281,
+     "proba": 0.6281,
+     "cote_juste": 1.59,
+     "cote_minimum": 1.67,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7248,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.701,
+     "proba": 0.701,
+     "cote_juste": 1.43,
+     "cote_minimum": 1.5,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.6322,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.6709,
+     "proba": 0.6709,
+     "cote_juste": 1.49,
+     "cote_minimum": 1.57,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.7501,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7501,
+     "cote_juste": 1.33,
+     "cote_minimum": 1.4,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.2499,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2499,
+     "cote_juste": 4.0,
+     "cote_minimum": 4.2,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5064,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4584,
+     "proba": 0.4584,
+     "cote_juste": 2.18,
+     "cote_minimum": 2.29,
+     "cote_moyenne_marche": 2.02
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4936,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5416,
+     "proba": 0.5416,
+     "cote_juste": 1.85,
+     "cote_minimum": 1.94,
+     "cote_moyenne_marche": 1.71
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.2769,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2769,
+     "cote_juste": 3.61,
+     "cote_minimum": 3.79,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.7231,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7231,
+     "cote_juste": 1.38,
+     "cote_minimum": 1.45,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5431,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5431,
+     "cote_juste": 1.84,
+     "cote_minimum": 1.93,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4569,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4569,
+     "cote_juste": 2.19,
+     "cote_minimum": 2.3,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.7453,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7453,
+     "cote_juste": 1.34,
+     "cote_minimum": 1.41,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.3872,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3872,
+     "cote_juste": 2.58,
+     "cote_minimum": 2.71,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.7129,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7129,
+     "cote_juste": 1.4,
+     "cote_minimum": 1.47,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.3609,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3609,
+     "cote_juste": 2.77,
+     "cote_minimum": 2.91,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.2967,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2967,
+     "cote_juste": 3.37,
+     "cote_minimum": 3.54,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6745,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6745,
+     "cote_juste": 1.48,
+     "cote_minimum": 1.56,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3255,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3255,
+     "cote_juste": 3.07,
+     "cote_minimum": 3.23,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.5708,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5708,
+     "cote_juste": 1.75,
+     "cote_minimum": 1.84,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.4292,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4292,
+     "cote_juste": 2.33,
+     "cote_minimum": 2.45,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.452,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.452,
+     "cote_juste": 2.21,
+     "cote_minimum": 2.32,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.548,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.548,
+     "cote_juste": 1.82,
+     "cote_minimum": 1.92,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.6328,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6328,
+     "cote_juste": 1.58,
+     "cote_minimum": 1.66,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.3672,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3672,
+     "cote_juste": 2.72,
+     "cote_minimum": 2.86,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.4587,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4587,
+     "cote_juste": 2.18,
+     "cote_minimum": 2.29,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.5413,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5413,
+     "cote_juste": 1.85,
+     "cote_minimum": 1.94,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "DVVVVDDVVD",
+     "bm": 1.2,
+     "be": 1.1,
+     "marque": 7,
+     "encaisse": 7,
+     "o15": 8,
+     "u35": 9,
+     "o25": 4,
+     "btts": 4
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "VVNDDNNVDN",
+     "bm": 1.2,
+     "be": 1.1,
+     "marque": 7,
+     "encaisse": 6,
+     "o15": 6,
+     "u35": 7,
+     "o25": 5,
+     "btts": 4
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Santa Clara - Estrela",
+   "championnat": "Portugal - Liga",
+   "div": "P1",
+   "coup_envoi": "2026-12-27 16:30",
+   "buts_attendus": {
+    "dom": 1.47,
+    "ext": 0.92
+   },
+   "lambda_boost": {
+    "dom": 1.501,
+    "ext": 1.042,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 5.9,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.5111,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4707,
+     "proba": 0.4707,
+     "cote_juste": 2.12,
+     "cote_minimum": 2.23,
+     "cote_moyenne_marche": 1.97,
+     "cote_winamax": 1.88,
+     "meilleure_cote_fr": 1.92,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2674,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2752,
+     "proba": 0.2752,
+     "cote_juste": 3.63,
+     "cote_minimum": 3.82,
+     "cote_moyenne_marche": 3.37,
+     "cote_winamax": 3.15,
+     "meilleure_cote_fr": 3.3,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.2157,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2541,
+     "proba": 0.2541,
+     "cote_juste": 3.94,
+     "cote_minimum": 4.13,
+     "cote_moyenne_marche": 3.65,
+     "cote_winamax": 3.3,
+     "meilleure_cote_fr": 3.65,
+     "meilleur_operateur": "Betclic"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.7843,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7459,
+     "proba": 0.7459,
+     "cote_juste": 1.34,
+     "cote_minimum": 1.41,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.7325,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7248,
+     "proba": 0.7248,
+     "cote_juste": 1.38,
+     "cote_minimum": 1.45,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.489,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5293,
+     "proba": 0.5293,
+     "cote_juste": 1.89,
+     "cote_minimum": 1.98,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.7463,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7463,
+     "cote_juste": 1.34,
+     "cote_minimum": 1.41,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.2537,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2537,
+     "cote_juste": 3.94,
+     "cote_minimum": 4.14,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.5005,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4692,
+     "proba": 0.4692,
+     "cote_juste": 2.13,
+     "cote_minimum": 2.24,
+     "cote_moyenne_marche": 1.98
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.4995,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5308,
+     "proba": 0.5308,
+     "cote_juste": 1.88,
+     "cote_minimum": 1.98,
+     "cote_moyenne_marche": 1.75
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.2716,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2716,
+     "cote_juste": 3.68,
+     "cote_minimum": 3.87,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.7284,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7284,
+     "cote_juste": 1.37,
+     "cote_minimum": 1.44,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.5271,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5271,
+     "cote_juste": 1.9,
+     "cote_minimum": 1.99,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.4729,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4729,
+     "cote_juste": 2.11,
+     "cote_minimum": 2.22,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.7988,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7988,
+     "cote_juste": 1.25,
+     "cote_minimum": 1.31,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.4649,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4649,
+     "cote_juste": 2.15,
+     "cote_minimum": 2.26,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.6243,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6243,
+     "cote_juste": 1.6,
+     "cote_minimum": 1.68,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.2731,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2731,
+     "cote_juste": 3.66,
+     "cote_minimum": 3.85,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.4001,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4001,
+     "cote_juste": 2.5,
+     "cote_minimum": 2.62,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6485,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6485,
+     "cote_juste": 1.54,
+     "cote_minimum": 1.62,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3515,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3515,
+     "cote_juste": 2.84,
+     "cote_minimum": 2.99,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.5403,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5403,
+     "cote_juste": 1.85,
+     "cote_minimum": 1.94,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.4597,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4597,
+     "cote_juste": 2.18,
+     "cote_minimum": 2.28,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.4208,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4208,
+     "cote_juste": 2.38,
+     "cote_minimum": 2.5,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.5792,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5792,
+     "cote_juste": 1.73,
+     "cote_minimum": 1.81,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.7256,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7256,
+     "cote_juste": 1.38,
+     "cote_minimum": 1.45,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.2744,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2744,
+     "cote_juste": 3.64,
+     "cote_minimum": 3.83,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.5666,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5666,
+     "cote_juste": 1.76,
+     "cote_minimum": 1.85,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.4334,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4334,
+     "cote_juste": 2.31,
+     "cote_minimum": 2.42,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "VNVDVDVNDN",
+     "bm": 1.2,
+     "be": 1.0,
+     "marque": 8,
+     "encaisse": 6,
+     "o15": 8,
+     "u35": 9,
+     "o25": 4,
+     "btts": 5
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "NDDDDDNVDN",
+     "bm": 1.1,
+     "be": 1.8,
+     "marque": 7,
+     "encaisse": 9,
+     "o15": 8,
+     "u35": 7,
+     "o25": 4,
+     "btts": 6
+    }
+   },
+   "signaux": ""
+  },
+  {
    "match": "Celtic - Motherwell",
    "championnat": "Écosse - Premiership",
    "div": "SC0",
@@ -16819,7 +22707,7 @@
      "cote_minimum": 1.34,
      "cote_moyenne_marche": 1.19,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.15,
+     "meilleure_cote_fr": 1.14,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -16832,7 +22720,7 @@
      "cote_minimum": 8.05,
      "cote_moyenne_marche": 7.15,
      "cote_winamax": null,
-     "meilleure_cote_fr": 6.75,
+     "meilleure_cote_fr": 6.5,
      "meilleur_operateur": "PMU"
     },
     {
@@ -16845,7 +22733,7 @@
      "cote_minimum": 12.17,
      "cote_moyenne_marche": 10.8,
      "cote_winamax": null,
-     "meilleure_cote_fr": 11.5,
+     "meilleure_cote_fr": 10.5,
      "meilleur_operateur": "PMU"
     },
     {
@@ -17165,7 +23053,7 @@
      "cote_minimum": 2.84,
      "cote_moyenne_marche": 2.51,
      "cote_winamax": null,
-     "meilleure_cote_fr": 2.4,
+     "meilleure_cote_fr": 2.35,
      "meilleur_operateur": "NetBet"
     },
     {
@@ -17178,7 +23066,7 @@
      "cote_minimum": 3.88,
      "cote_moyenne_marche": 3.43,
      "cote_winamax": null,
-     "meilleure_cote_fr": 3.2,
+     "meilleure_cote_fr": 3.3,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -17524,7 +23412,7 @@
      "cote_minimum": 4.08,
      "cote_moyenne_marche": 3.61,
      "cote_winamax": null,
-     "meilleure_cote_fr": 3.35,
+     "meilleure_cote_fr": 3.5,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -17537,7 +23425,7 @@
      "cote_minimum": 2.76,
      "cote_moyenne_marche": 2.44,
      "cote_winamax": null,
-     "meilleure_cote_fr": 2.3,
+     "meilleure_cote_fr": 2.32,
      "meilleur_operateur": "NetBet"
     },
     {
@@ -17870,7 +23758,7 @@
      "cote_minimum": 3.93,
      "cote_moyenne_marche": 3.47,
      "cote_winamax": null,
-     "meilleure_cote_fr": 3.25,
+     "meilleure_cote_fr": 3.3,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -17883,7 +23771,7 @@
      "cote_minimum": 3.12,
      "cote_moyenne_marche": 2.76,
      "cote_winamax": null,
-     "meilleure_cote_fr": 2.6,
+     "meilleure_cote_fr": 2.65,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -18217,7 +24105,7 @@
      "cote_moyenne_marche": 5.64,
      "cote_winamax": null,
      "meilleure_cote_fr": 5.5,
-     "meilleur_operateur": "PMU"
+     "meilleur_operateur": "NetBet"
     },
     {
      "marche": "2",
@@ -18229,7 +24117,7 @@
      "cote_minimum": 1.46,
      "cote_moyenne_marche": 1.29,
      "cote_winamax": null,
-     "meilleure_cote_fr": 1.23,
+     "meilleure_cote_fr": 1.21,
      "meilleur_operateur": "Unibet"
     },
     {
@@ -18515,6 +24403,352 @@
      "encaisse": 7,
      "o15": 10,
      "u35": 5,
+     "o25": 9,
+     "btts": 7
+    }
+   },
+   "signaux": ""
+  },
+  {
+   "match": "Hearts - Hibernian",
+   "championnat": "Écosse - Premiership",
+   "div": "SC0",
+   "coup_envoi": "2026-12-27 13:00",
+   "buts_attendus": {
+    "dom": 2.22,
+    "ext": 0.94
+   },
+   "lambda_boost": {
+    "dom": 2.04,
+    "ext": 1.05,
+    "source": "marché"
+   },
+   "corners_attendus": null,
+   "cartons_attendus": 5.6,
+   "fiabilite": "bonne",
+   "marches": [
+    {
+     "marche": "1",
+     "proba_modele": 0.6758,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5967,
+     "proba": 0.5967,
+     "cote_juste": 1.68,
+     "cote_minimum": 1.76,
+     "cote_moyenne_marche": 1.56,
+     "cote_winamax": null,
+     "meilleure_cote_fr": 1.48,
+     "meilleur_operateur": "NetBet"
+    },
+    {
+     "marche": "N",
+     "proba_modele": 0.2122,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.2222,
+     "proba": 0.2222,
+     "cote_juste": 4.5,
+     "cote_minimum": 4.73,
+     "cote_moyenne_marche": 4.19,
+     "cote_winamax": null,
+     "meilleure_cote_fr": 4.1,
+     "meilleur_operateur": "Unibet"
+    },
+    {
+     "marche": "2",
+     "proba_modele": 0.1302,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.1811,
+     "proba": 0.1811,
+     "cote_juste": 5.52,
+     "cote_minimum": 5.8,
+     "cote_moyenne_marche": 5.14,
+     "cote_winamax": null,
+     "meilleure_cote_fr": 5.0,
+     "meilleur_operateur": "PMU"
+    },
+    {
+     "marche": "1N",
+     "proba_modele": 0.8698,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.8189,
+     "proba": 0.8189,
+     "cote_juste": 1.22,
+     "cote_minimum": 1.28,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "12",
+     "proba_modele": 0.788,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.7778,
+     "proba": 0.7778,
+     "cote_juste": 1.29,
+     "cote_minimum": 1.35,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "N2",
+     "proba_modele": 0.3243,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4033,
+     "proba": 0.4033,
+     "cote_juste": 2.48,
+     "cote_minimum": 2.6,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+1.5 buts",
+     "proba_modele": 0.8128,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8128,
+     "cote_juste": 1.23,
+     "cote_minimum": 1.29,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-1.5 buts",
+     "proba_modele": 0.1872,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.1872,
+     "cote_juste": 5.34,
+     "cote_minimum": 5.61,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+2.5 buts",
+     "proba_modele": 0.6082,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.5979,
+     "proba": 0.5979,
+     "cote_juste": 1.67,
+     "cote_minimum": 1.76,
+     "cote_moyenne_marche": 1.56
+    },
+    {
+     "marche": "-2.5 buts",
+     "proba_modele": 0.3918,
+     "source_marche": "moyenne des bookmakers (football-data)",
+     "proba_marche": 0.4021,
+     "proba": 0.4021,
+     "cote_juste": 2.49,
+     "cote_minimum": 2.61,
+     "cote_moyenne_marche": 2.32
+    },
+    {
+     "marche": "+3.5 buts",
+     "proba_modele": 0.3726,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3726,
+     "cote_juste": 2.68,
+     "cote_minimum": 2.82,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 buts",
+     "proba_modele": 0.6274,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6274,
+     "cote_juste": 1.59,
+     "cote_minimum": 1.67,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : oui",
+     "proba_modele": 0.568,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.568,
+     "cote_juste": 1.76,
+     "cote_minimum": 1.85,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Les 2 marquent : non",
+     "proba_modele": 0.432,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.432,
+     "cote_juste": 2.32,
+     "cote_minimum": 2.43,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +0.5 but",
+     "proba_modele": 0.8955,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.8955,
+     "cote_juste": 1.12,
+     "cote_minimum": 1.17,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. +1.5 but",
+     "proba_modele": 0.6442,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6442,
+     "cote_juste": 1.55,
+     "cote_minimum": 1.63,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +0.5 but",
+     "proba_modele": 0.6327,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6327,
+     "cote_juste": 1.58,
+     "cote_minimum": 1.66,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Ext. +1.5 but",
+     "proba_modele": 0.2807,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2807,
+     "cote_juste": 3.56,
+     "cote_minimum": 3.74,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "Dom. ou nul, les 2 marquent : non",
+     "proba_modele": 0.3903,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3903,
+     "cote_juste": 2.56,
+     "cote_minimum": 2.69,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+8.5 corners",
+     "proba_modele": 0.6498,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.6498,
+     "cote_juste": 1.54,
+     "cote_minimum": 1.62,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-8.5 corners",
+     "proba_modele": 0.3502,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.3502,
+     "cote_juste": 2.86,
+     "cote_minimum": 3.0,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+9.5 corners",
+     "proba_modele": 0.5419,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5419,
+     "cote_juste": 1.85,
+     "cote_minimum": 1.94,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-9.5 corners",
+     "proba_modele": 0.4581,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4581,
+     "cote_juste": 2.18,
+     "cote_minimum": 2.29,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+10.5 corners",
+     "proba_modele": 0.4224,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4224,
+     "cote_juste": 2.37,
+     "cote_minimum": 2.49,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-10.5 corners",
+     "proba_modele": 0.5776,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5776,
+     "cote_juste": 1.73,
+     "cote_minimum": 1.82,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+3.5 cartons",
+     "proba_modele": 0.7074,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.7074,
+     "cote_juste": 1.41,
+     "cote_minimum": 1.48,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-3.5 cartons",
+     "proba_modele": 0.2926,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.2926,
+     "cote_juste": 3.42,
+     "cote_minimum": 3.59,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "+4.5 cartons",
+     "proba_modele": 0.5447,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.5447,
+     "cote_juste": 1.84,
+     "cote_minimum": 1.93,
+     "cote_moyenne_marche": null
+    },
+    {
+     "marche": "-4.5 cartons",
+     "proba_modele": 0.4553,
+     "source_marche": null,
+     "proba_marche": null,
+     "proba": 0.4553,
+     "cote_juste": 2.2,
+     "cote_minimum": 2.31,
+     "cote_moyenne_marche": null
+    }
+   ],
+   "forme": {
+    "dom": {
+     "n": 10,
+     "bilan": "DVNDVVVVVD",
+     "bm": 3.1,
+     "be": 2.0,
+     "marque": 10,
+     "encaisse": 6,
+     "o15": 10,
+     "u35": 2,
+     "o25": 9,
+     "btts": 6
+    },
+    "ext": {
+     "n": 10,
+     "bilan": "DDNVDVDVDN",
+     "bm": 1.4,
+     "be": 1.8,
+     "marque": 8,
+     "encaisse": 9,
+     "o15": 10,
+     "u35": 7,
      "o25": 9,
      "btts": 7
     }
@@ -19547,6 +25781,30 @@
    "a_verifier": true
   },
   {
+   "match": "Cesena - Pisa",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 17:15",
+   "marche": "Ext. +0.5 but",
+   "proba": 0.7801,
+   "cote_minimum": 1.35,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Coventry - Chelsea",
+   "championnat": "Angleterre - Premier League",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "12",
+   "proba": 0.7799,
+   "cote_minimum": 1.35,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Wolves - Swansea",
    "championnat": "Angleterre - Championship",
    "coup_envoi": "2026-12-26 16:00",
@@ -19559,11 +25817,35 @@
    "a_verifier": true
   },
   {
+   "match": "Cesena - Pisa",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 17:15",
+   "marche": "Dom. +0.5 but",
+   "proba": 0.7788,
+   "cote_minimum": 1.35,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Barnet - Colchester",
    "championnat": "Angleterre - League Two",
    "coup_envoi": "2026-12-26 16:00",
    "marche": "12",
    "proba": 0.7782,
+   "cote_minimum": 1.35,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Hearts - Hibernian",
+   "championnat": "Écosse - Premiership",
+   "coup_envoi": "2026-12-27 13:00",
+   "marche": "12",
+   "proba": 0.7778,
    "cote_minimum": 1.35,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
@@ -19655,6 +25937,18 @@
    "a_verifier": true
   },
   {
+   "match": "Modena - Palermo",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 12:30",
+   "marche": "+1.5 buts",
+   "proba": 0.7724,
+   "cote_minimum": 1.36,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Newcastle - Man City",
    "championnat": "Angleterre - Premier League",
    "coup_envoi": "2026-12-26 21:00",
@@ -19684,6 +25978,18 @@
    "coup_envoi": "2026-12-26 16:00",
    "marche": "12",
    "proba": 0.772,
+   "cote_minimum": 1.36,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Catanzaro - Empoli",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "1N",
+   "proba": 0.7718,
    "cote_minimum": 1.36,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
@@ -19766,6 +26072,18 @@
    "match": "Aston Villa - Leeds",
    "championnat": "Angleterre - Premier League",
    "coup_envoi": "2026-12-26 13:30",
+   "marche": "+1.5 buts",
+   "proba": 0.7676,
+   "cote_minimum": 1.37,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Arezzo - Vicenza",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
    "marche": "+1.5 buts",
    "proba": 0.7676,
    "cote_minimum": 1.37,
@@ -19943,6 +26261,18 @@
    "a_verifier": true
   },
   {
+   "match": "Virtus Entella - Benevento",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "Ext. +0.5 but",
+   "proba": 0.7618,
+   "cote_minimum": 1.38,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Avellino - Juve Stabia",
    "championnat": "Italie - Serie B",
    "coup_envoi": "2026-12-26 17:15",
@@ -19960,6 +26290,18 @@
    "coup_envoi": "2026-12-26 16:00",
    "marche": "Dom. +0.5 but",
    "proba": 0.7607,
+   "cote_minimum": 1.38,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Anderlecht - St Truiden",
+   "championnat": "Belgique - Pro League",
+   "coup_envoi": "2026-12-27 13:30",
+   "marche": "12",
+   "proba": 0.7602,
    "cote_minimum": 1.38,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
@@ -20123,6 +26465,18 @@
    "a_verifier": true
   },
   {
+   "match": "Gent - Antwerp",
+   "championnat": "Belgique - Pro League",
+   "coup_envoi": "2026-12-27 18:30",
+   "marche": "12",
+   "proba": 0.755,
+   "cote_minimum": 1.39,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Tottenham - Bournemouth",
    "championnat": "Angleterre - Premier League",
    "coup_envoi": "2026-12-26 16:00",
@@ -20152,6 +26506,18 @@
    "coup_envoi": "2026-12-26 18:15",
    "marche": "12",
    "proba": 0.752,
+   "cote_minimum": 1.4,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Man United - Nott'm Forest",
+   "championnat": "Angleterre - Premier League",
+   "coup_envoi": "2026-12-27 17:30",
+   "marche": "Ext. +0.5 but",
+   "proba": 0.7518,
    "cote_minimum": 1.4,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
@@ -20195,11 +26561,47 @@
    "a_verifier": true
   },
   {
+   "match": "Virtus Entella - Benevento",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "+1.5 buts",
+   "proba": 0.7503,
+   "cote_minimum": 1.4,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Blackburn - Birmingham",
    "championnat": "Angleterre - Championship",
    "coup_envoi": "2026-12-26 16:00",
    "marche": "Ext. +0.5 but",
    "proba": 0.7502,
+   "cote_minimum": 1.4,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Sampdoria - Verona",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 19:30",
+   "marche": "+1.5 buts",
+   "proba": 0.7501,
+   "cote_minimum": 1.4,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Anderlecht - St Truiden",
+   "championnat": "Belgique - Pro League",
+   "coup_envoi": "2026-12-27 13:30",
+   "marche": "Ext. +0.5 but",
+   "proba": 0.7499,
    "cote_minimum": 1.4,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
@@ -20291,6 +26693,30 @@
    "a_verifier": true
   },
   {
+   "match": "Catanzaro - Empoli",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "12",
+   "proba": 0.7466,
+   "cote_minimum": 1.41,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Santa Clara - Estrela",
+   "championnat": "Portugal - Liga",
+   "coup_envoi": "2026-12-27 16:30",
+   "marche": "+1.5 buts",
+   "proba": 0.7463,
+   "cote_minimum": 1.41,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Ipswich - Brentford",
    "championnat": "Angleterre - Premier League",
    "coup_envoi": "2026-12-26 16:00",
@@ -20315,11 +26741,47 @@
    "a_verifier": true
   },
   {
+   "match": "Santa Clara - Estrela",
+   "championnat": "Portugal - Liga",
+   "coup_envoi": "2026-12-27 16:30",
+   "marche": "1N",
+   "proba": 0.7459,
+   "cote_minimum": 1.41,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Dunfermline - Raith Rvs",
    "championnat": "Écosse - Championship",
    "coup_envoi": "2026-12-26 16:00",
    "marche": "-3.5 buts",
    "proba": 0.7459,
+   "cote_minimum": 1.41,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Man United - Nott'm Forest",
+   "championnat": "Angleterre - Premier League",
+   "coup_envoi": "2026-12-27 17:30",
+   "marche": "12",
+   "proba": 0.7455,
+   "cote_minimum": 1.41,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Sampdoria - Verona",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 19:30",
+   "marche": "Dom. +0.5 but",
+   "proba": 0.7453,
    "cote_minimum": 1.41,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
@@ -20483,6 +26945,18 @@
    "a_verifier": true
   },
   {
+   "match": "Cremonese - Ascoli",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "12",
+   "proba": 0.7363,
+   "cote_minimum": 1.43,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Kortrijk - Cercle Brugge",
    "championnat": "Belgique - Pro League",
    "coup_envoi": "2026-12-26 16:00",
@@ -20498,6 +26972,18 @@
    "match": "Oud-Heverlee Leuven - Westerlo",
    "championnat": "Belgique - Pro League",
    "coup_envoi": "2026-12-26 18:15",
+   "marche": "Ext. +0.5 but",
+   "proba": 0.7357,
+   "cote_minimum": 1.43,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Cremonese - Ascoli",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
    "marche": "Ext. +0.5 but",
    "proba": 0.7357,
    "cote_minimum": 1.43,
@@ -20651,11 +27137,35 @@
    "a_verifier": true
   },
   {
+   "match": "Mechelen - Waregem",
+   "championnat": "Belgique - Pro League",
+   "coup_envoi": "2026-12-27 19:15",
+   "marche": "12",
+   "proba": 0.7272,
+   "cote_minimum": 1.44,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Crawley Town - Gillingham",
    "championnat": "Angleterre - League Two",
    "coup_envoi": "2026-12-26 16:00",
    "marche": "12",
    "proba": 0.7212,
+   "cote_minimum": 1.46,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Arezzo - Vicenza",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "1N",
+   "proba": 0.7192,
    "cote_minimum": 1.46,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
@@ -20669,6 +27179,18 @@
    "marche": "1N",
    "proba": 0.7187,
    "cote_minimum": 1.46,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Modena - Palermo",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 12:30",
+   "marche": "1N",
+   "proba": 0.7123,
+   "cote_minimum": 1.47,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
    "fiabilite": "bonne",
@@ -20735,12 +27257,48 @@
    "a_verifier": true
   },
   {
+   "match": "Sudtirol - Carrarese",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "+1.5 buts",
+   "proba": 0.6912,
+   "cote_minimum": 1.52,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Club Brugge - Charleroi",
    "championnat": "Belgique - Pro League",
    "coup_envoi": "2026-12-26 13:30",
    "marche": "Ext. +0.5 but",
    "proba": 0.6886,
    "cote_minimum": 1.52,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Gent - Antwerp",
+   "championnat": "Belgique - Pro League",
+   "coup_envoi": "2026-12-27 18:30",
+   "marche": "Ext. +0.5 but",
+   "proba": 0.6823,
+   "cote_minimum": 1.54,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Sudtirol - Carrarese",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "12",
+   "proba": 0.6809,
+   "cote_minimum": 1.54,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
    "fiabilite": "bonne",
@@ -20765,6 +27323,42 @@
    "marche": "Dom. +1.5 but",
    "proba": 0.6749,
    "cote_minimum": 1.56,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Mechelen - Waregem",
+   "championnat": "Belgique - Pro League",
+   "coup_envoi": "2026-12-27 19:15",
+   "marche": "N2",
+   "proba": 0.6719,
+   "cote_minimum": 1.56,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Mantova - Padova",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "-3.5 buts",
+   "proba": 0.6705,
+   "cote_minimum": 1.57,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Genk - Lommel SK",
+   "championnat": "Belgique - Pro League",
+   "coup_envoi": "2026-12-27 16:00",
+   "marche": "-3.5 buts",
+   "proba": 0.6669,
+   "cote_minimum": 1.57,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
    "fiabilite": "bonne",
@@ -20807,6 +27401,30 @@
    "a_verifier": true
   },
   {
+   "match": "Crystal Palace - Arsenal",
+   "championnat": "Angleterre - Premier League",
+   "coup_envoi": "2026-12-27 20:00",
+   "marche": "Dom. +0.5 but",
+   "proba": 0.6609,
+   "cote_minimum": 1.59,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Genk - Lommel SK",
+   "championnat": "Belgique - Pro League",
+   "coup_envoi": "2026-12-27 16:00",
+   "marche": "Ext. +0.5 but",
+   "proba": 0.6602,
+   "cote_minimum": 1.59,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Huddersfield - Blackpool",
    "championnat": "Angleterre - League One",
    "coup_envoi": "2026-12-26 16:00",
@@ -20831,11 +27449,35 @@
    "a_verifier": true
   },
   {
+   "match": "Hearts - Hibernian",
+   "championnat": "Écosse - Premiership",
+   "coup_envoi": "2026-12-27 13:00",
+   "marche": "Dom. +1.5 but",
+   "proba": 0.6442,
+   "cote_minimum": 1.63,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Celtic - Motherwell",
    "championnat": "Écosse - Premiership",
    "coup_envoi": "2026-12-26 16:00",
    "marche": "Ext. +0.5 but",
    "proba": 0.6428,
+   "cote_minimum": 1.63,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Crystal Palace - Arsenal",
+   "championnat": "Angleterre - Premier League",
+   "coup_envoi": "2026-12-27 20:00",
+   "marche": "-3.5 buts",
+   "proba": 0.6423,
    "cote_minimum": 1.63,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
@@ -20867,6 +27509,18 @@
    "a_verifier": true
   },
   {
+   "match": "Coventry - Chelsea",
+   "championnat": "Angleterre - Premier League",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "Les 2 marquent : oui",
+   "proba": 0.6371,
+   "cote_minimum": 1.65,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
    "match": "Huddersfield - Blackpool",
    "championnat": "Angleterre - League One",
    "coup_envoi": "2026-12-26 16:00",
@@ -20885,6 +27539,18 @@
    "marche": "Dom. +1.5 but",
    "proba": 0.6047,
    "cote_minimum": 1.74,
+   "cote_moyenne_marche": null,
+   "value_vs_marche": null,
+   "fiabilite": "bonne",
+   "a_verifier": true
+  },
+  {
+   "match": "Mantova - Padova",
+   "championnat": "Italie - Serie B",
+   "coup_envoi": "2026-12-27 15:00",
+   "marche": "Dom. +1.5 but",
+   "proba": 0.5995,
+   "cote_minimum": 1.75,
    "cote_moyenne_marche": null,
    "value_vs_marche": null,
    "fiabilite": "bonne",
