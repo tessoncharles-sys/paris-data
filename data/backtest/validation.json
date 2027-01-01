@@ -1,111 +1,113 @@
 {
- "periode_test": "2026-02-04 → 2026-12-01",
- "apprentissage_avant": "2026-08-03",
+ "periode_test": "2026-03-07 → 2027-01-01",
+ "apprentissage_avant": "2026-09-03",
  "validation": {
   "+/- 1,5 et 3,5 buts": {
-   "brier_brut": 0.1972,
-   "brier_calibre": 0.1948,
+   "brier_brut": 0.1958,
+   "brier_calibre": 0.1932,
    "calibration": [
-    "23% annoncé → 23% réel (n=2995)",
-    "34% annoncé → 38% réel (n=1085)",
-    "43% annoncé → 46% réel (n=160)",
-    "57% annoncé → 54% réel (n=160)",
-    "66% annoncé → 62% réel (n=1085)",
-    "75% annoncé → 75% réel (n=2251)",
-    "83% annoncé → 83% réel (n=741)"
+    "22% annoncé → 23% réel (n=3309)",
+    "34% annoncé → 35% réel (n=1328)",
+    "44% annoncé → 46% réel (n=325)",
+    "56% annoncé → 54% réel (n=326)",
+    "66% annoncé → 65% réel (n=1327)",
+    "75% annoncé → 74% réel (n=2215)",
+    "83% annoncé → 83% réel (n=1064)",
+    "91% annoncé → 93% réel (n=30)"
    ]
   },
   "+/- 2,5 buts": {
-   "brier_brut": 0.2458,
-   "brier_calibre": 0.2419,
-   "brier_marche": 0.2391,
-   "brier_final": 0.2391,
+   "brier_brut": 0.2439,
+   "brier_calibre": 0.2414,
+   "brier_marche": 0.2394,
+   "brier_final": 0.2394,
    "calibration": [
-    "27% annoncé → 33% réel (n=48)",
-    "37% annoncé → 34% réel (n=525)",
-    "45% annoncé → 46% réel (n=1546)",
-    "55% annoncé → 54% réel (n=1548)",
-    "63% annoncé → 66% réel (n=525)",
-    "73% annoncé → 65% réel (n=46)"
+    "27% annoncé → 33% réel (n=92)",
+    "36% annoncé → 35% réel (n=704)",
+    "45% annoncé → 46% réel (n=1684)",
+    "55% annoncé → 54% réel (n=1686)",
+    "64% annoncé → 65% réel (n=704)",
+    "73% annoncé → 67% réel (n=90)"
    ]
   },
   "1X2": {
-   "brier_brut": 0.1992,
-   "brier_calibre": 0.1994,
-   "brier_marche": 0.1945,
-   "brier_final": 0.1945,
+   "brier_brut": 0.2005,
+   "brier_calibre": 0.2004,
+   "brier_marche": 0.1962,
+   "brier_final": 0.1962,
    "calibration": [
-    "24% annoncé → 22% réel (n=3526)",
-    "34% annoncé → 35% réel (n=1127)",
-    "45% annoncé → 47% réel (n=835)",
-    "54% annoncé → 57% réel (n=523)",
-    "64% annoncé → 69% réel (n=233)",
-    "74% annoncé → 76% réel (n=91)"
+    "23% annoncé → 23% réel (n=4173)",
+    "35% annoncé → 34% réel (n=1270)",
+    "45% annoncé → 47% réel (n=915)",
+    "55% annoncé → 55% réel (n=607)",
+    "64% annoncé → 67% réel (n=306)",
+    "74% annoncé → 69% réel (n=131)",
+    "83% annoncé → 81% réel (n=37)"
    ]
   },
   "Buts par équipe": {
-   "brier_brut": 0.2041,
-   "brier_calibre": 0.2034,
+   "brier_brut": 0.2032,
+   "brier_calibre": 0.2025,
    "calibration": [
-    "25% annoncé → 23% réel (n=667)",
-    "35% annoncé → 35% réel (n=1378)",
-    "45% annoncé → 46% réel (n=1254)",
-    "55% annoncé → 54% réel (n=906)",
-    "66% annoncé → 66% réel (n=1184)",
-    "75% annoncé → 75% réel (n=1729)",
-    "84% annoncé → 84% réel (n=1179)",
-    "92% annoncé → 93% réel (n=183)"
+    "25% annoncé → 23% réel (n=790)",
+    "35% annoncé → 34% réel (n=1541)",
+    "45% annoncé → 45% réel (n=1461)",
+    "55% annoncé → 56% réel (n=1139)",
+    "65% annoncé → 66% réel (n=1349)",
+    "75% annoncé → 75% réel (n=1870)",
+    "84% annoncé → 83% réel (n=1491)",
+    "92% annoncé → 93% réel (n=283)"
    ]
   },
   "Cartons": {
-   "brier_brut": 0.2399,
-   "brier_calibre": 0.2358,
+   "brier_brut": 0.2368,
+   "brier_calibre": 0.2373,
    "calibration": [
-    "26% annoncé → 27% réel (n=483)",
-    "36% annoncé → 37% réel (n=1579)",
-    "45% annoncé → 45% réel (n=2178)",
-    "55% annoncé → 55% réel (n=2178)",
-    "64% annoncé → 63% réel (n=1579)",
-    "74% annoncé → 73% réel (n=448)",
-    "82% annoncé → 79% réel (n=34)"
+    "25% annoncé → 30% réel (n=784)",
+    "36% annoncé → 38% réel (n=1727)",
+    "45% annoncé → 45% réel (n=2451)",
+    "55% annoncé → 55% réel (n=2451)",
+    "64% annoncé → 62% réel (n=1727)",
+    "74% annoncé → 69% réel (n=681)",
+    "83% annoncé → 77% réel (n=100)"
    ]
   },
   "Corners": {
-   "brier_brut": 0.2446,
-   "brier_calibre": 0.2366,
+   "brier_brut": 0.2467,
+   "brier_calibre": 0.2371,
    "calibration": [
-    "27% annoncé → 26% réel (n=389)",
-    "36% annoncé → 36% réel (n=2496)",
-    "45% annoncé → 44% réel (n=3475)",
-    "55% annoncé → 56% réel (n=3475)",
-    "64% annoncé → 64% réel (n=2496)",
-    "73% annoncé → 73% réel (n=376)"
+    "27% annoncé → 29% réel (n=402)",
+    "36% annoncé → 35% réel (n=2746)",
+    "45% annoncé → 44% réel (n=4295)",
+    "55% annoncé → 56% réel (n=4295)",
+    "64% annoncé → 65% réel (n=2746)",
+    "73% annoncé → 71% réel (n=386)"
    ]
   },
   "Double chance": {
-   "brier_brut": 0.1992,
-   "brier_calibre": 0.1994,
-   "brier_marche": 0.1945,
-   "brier_final": 0.1945,
+   "brier_brut": 0.2005,
+   "brier_calibre": 0.2004,
+   "brier_marche": 0.1962,
+   "brier_final": 0.1962,
    "calibration": [
-    "24% annoncé → 25% réel (n=116)",
-    "36% annoncé → 31% réel (n=233)",
-    "46% annoncé → 43% réel (n=522)",
-    "55% annoncé → 53% réel (n=835)",
-    "66% annoncé → 65% réel (n=1133)",
-    "74% annoncé → 76% réel (n=2870)",
-    "84% annoncé → 84% réel (n=560)",
-    "92% annoncé → 89% réel (n=91)"
+    "23% annoncé → 28% réel (n=172)",
+    "36% annoncé → 34% réel (n=307)",
+    "45% annoncé → 45% réel (n=606)",
+    "55% annoncé → 53% réel (n=915)",
+    "65% annoncé → 66% réel (n=1276)",
+    "74% annoncé → 75% réel (n=3352)",
+    "84% annoncé → 85% réel (n=694)",
+    "93% annoncé → 88% réel (n=121)"
    ]
   },
   "Les 2 marquent": {
-   "brier_brut": 0.2469,
-   "brier_calibre": 0.2449,
+   "brier_brut": 0.2456,
+   "brier_calibre": 0.2435,
    "calibration": [
-    "37% annoncé → 38% réel (n=461)",
-    "45% annoncé → 46% réel (n=1659)",
-    "55% annoncé → 54% réel (n=1659)",
-    "63% annoncé → 62% réel (n=461)"
+    "37% annoncé → 37% réel (n=670)",
+    "45% annoncé → 45% réel (n=1788)",
+    "55% annoncé → 55% réel (n=1788)",
+    "63% annoncé → 63% réel (n=670)"
    ]
   },
   "paris_simules_periode_test": {
@@ -114,116 +116,116 @@
  },
  "coefficients": {
   "+1.5 buts": [
-   0.6625,
-   0.5229
+   0.6061,
+   0.5931
   ],
   "+10.5 corners": [
-   -0.2145,
-   0.4
+   -0.2049,
+   0.354
   ],
   "+2.5 buts": [
-   0.1731,
-   0.5857
+   0.1515,
+   0.64
   ],
   "+3.5 buts": [
-   -0.2638,
-   0.5682
+   -0.2362,
+   0.5802
   ],
   "+3.5 cartons": [
-   0.1529,
-   0.4936
+   0.1305,
+   0.5221
   ],
   "+4.5 cartons": [
-   -0.1725,
-   0.5136
+   -0.175,
+   0.5588
   ],
   "+8.5 corners": [
-   0.3346,
-   0.362
+   0.3751,
+   0.3341
   ],
   "+9.5 corners": [
-   0.0674,
-   0.3923
+   0.0958,
+   0.3406
   ],
   "-1.5 buts": [
-   -0.6627,
-   0.5226
+   -0.6067,
+   0.5925
   ],
   "-10.5 corners": [
-   0.2145,
-   0.4
+   0.2049,
+   0.354
   ],
   "-2.5 buts": [
-   -0.173,
-   0.5855
+   -0.1514,
+   0.6397
   ],
   "-3.5 buts": [
-   0.2639,
-   0.5681
+   0.2364,
+   0.58
   ],
   "-3.5 cartons": [
-   -0.1529,
-   0.4936
+   -0.1305,
+   0.5221
   ],
   "-4.5 cartons": [
-   0.1725,
-   0.5136
+   0.175,
+   0.5588
   ],
   "-8.5 corners": [
-   -0.3346,
-   0.362
+   -0.3751,
+   0.3341
   ],
   "-9.5 corners": [
-   -0.0674,
-   0.3923
+   -0.0958,
+   0.3406
   ],
   "1": [
-   0.0384,
-   1.0233
+   0.033,
+   1.045
   ],
   "12": [
-   0.2759,
-   0.7135
+   0.2065,
+   0.7519
   ],
   "1N": [
-   0.0425,
-   1.0552
+   0.038,
+   1.0842
   ],
   "2": [
-   -0.0425,
-   1.055
+   -0.038,
+   1.084
   ],
   "Dom. +0.5 but": [
-   0.3332,
-   0.8621
+   0.2854,
+   0.9061
   ],
   "Dom. +1.5 but": [
-   0.0816,
-   0.8252
+   0.0785,
+   0.8498
   ],
   "Ext. +0.5 but": [
-   0.1526,
-   0.8774
+   0.1415,
+   0.8941
   ],
   "Ext. +1.5 but": [
-   -0.0785,
-   0.7574
+   -0.0658,
+   0.7791
   ],
   "Les 2 marquent : non": [
-   -0.1851,
-   0.509
+   -0.1711,
+   0.615
   ],
   "Les 2 marquent : oui": [
-   0.1851,
-   0.509
+   0.1711,
+   0.615
   ],
   "N": [
-   -0.2816,
-   0.7084
+   -0.2119,
+   0.7473
   ],
   "N2": [
-   -0.0381,
-   1.0228
+   -0.0328,
+   1.0444
   ]
  }
 }
